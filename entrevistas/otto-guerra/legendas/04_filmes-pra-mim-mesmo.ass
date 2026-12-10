@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.83,D,,0,0,0,,Eu nunca pensei nos filmes
+Dialogue: 0,0:00:01.83,0:00:03.09,D,,0,0,0,,nesse sentido, eu sempre fazia
+Dialogue: 0,0:00:03.09,0:00:05.21,D,,0,0,0,,os filmes para mim mesmo,
+Dialogue: 0,0:00:06.03,0:00:07.33,D,,0,0,0,,porque eu sabia que não ia ter
+Dialogue: 0,0:00:07.33,0:00:10.33,D,,0,0,0,,nada além de eu me divertir
+Dialogue: 0,0:00:10.33,0:00:14.93,D,,0,0,0,,muito, falar, debochar de mim
+Dialogue: 0,0:00:14.93,0:00:17.35,D,,0,0,0,,mesmo, rir da minha pessoa.
+Dialogue: 0,0:00:20.65,0:00:22.49,D,,0,0,0,,Na real, me parece que a
+Dialogue: 0,0:00:22.49,0:00:24.49,D,,0,0,0,,gente, na década de 50,
+Dialogue: 0,0:00:24.49,0:00:26.75,D,,0,0,0,,60, a gente foi meio que
+Dialogue: 0,0:00:26.75,0:00:29.89,D,,0,0,0,,vítima, vítima do meu pai e da
+Dialogue: 0,0:00:29.89,0:00:33.17,D,,0,0,0,,minha mãe também, da nossa
+Dialogue: 0,0:00:33.17,0:00:36.19,D,,0,0,0,,civilização, que está bem
+Dialogue: 0,0:00:36.19,0:00:37.13,D,,0,0,0,,decadente agora.
+Dialogue: 0,0:00:37.13,0:00:39.75,D,,0,0,0,,E eu me dei conta disso logo
+Dialogue: 0,0:00:39.75,0:00:41.39,D,,0,0,0,,no início e não queria fazer
+Dialogue: 0,0:00:41.39,0:00:45.47,D,,0,0,0,,filmes que não fossem rir,
+Dialogue: 0,0:00:45.47,0:00:47.65,D,,0,0,0,,não, não fossem umas piadas de
+Dialogue: 0,0:00:47.65,0:00:51.33,D,,0,0,0,,tudo, da religião,
+Dialogue: 0,0:00:51.89,0:00:55.17,D,,0,0,0,,da cultura brasileira.

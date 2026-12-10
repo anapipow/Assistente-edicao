@@ -1,14 +1,14 @@
 import json,subprocess,sys,re
-# Cortes 3:4 de vídeo vertical HDR (iPhone): tonemap para SDR, crop 1080x1440 y=60, legenda .ass. Ajustar S, W, fix, cuts e OV para cada entrevista.
-S="/tmp/claude-0/s/091940751065/scratchpad/"
-W=json.load(open(S+"words2.json"))
-fix={"Tuan":"Tuã","indigina,":"indigna,","indigina.":"indigna.","Mocasel,":"Mocarzel,","textura":"tessitura","mentira.":"mentindo.",
-"pá,":"pai,","Semanovo,":"Semanovschi,","Seco,":"Secco,","treves.":"travellings.","treves":"travellings","o melhor pessoa":"a melhor pessoa","um filme do Orivão de Saravá":"o filme ~ ~ Dorivando Saravá","com ela.":"com elas.","beber ou morto,":"beber o morto,","o Mundo é":"o mundo é","é pai,":"é, pai,","fala, a porta contraplano.":"fala, ~ corta, contraplano.","assim, eu tenho":"~ eu tenho","vê -la,":"~ vê-la,"}
-cuts=[("01_um-filme-de-retorno",42.71,98.57),("02_contracolonial",99.03,128.61),("03_o-tempo-do-filme",157.84,212.18),
-("04_o-filho-e-o-celular",212.18,262.02),("05_a-melhor-pessoa",283.47,341.07),("06_nao-fazer-novela",341.85,364.87),
-("07_sem-grua-sem-drone",395.81,418.17),("08_planta-uma-arvore",448.08,489.26),("09_seculares-e-gil",490.42,537.04)]
+# Cortes 3:4 de vídeo vertical HDR (iPhone): tonemap SDR, crop 1080x1440 y=60, legenda .ass. Ajustar S, fix, cuts, OV (bordas) e JUMP (tirar trecho: início, fim, quadro congelado).
+S="/tmp/claude-0/s/091940751065/scratchpad/otto/"
+W=json.load(open(S+"words.json"))
+fix={"Erica":"Érica","Erika":"Érica","o travessio,":"o Travessia,","o travessia":"o Travessia","quando eu tinha":"quando ~ tinha","pro paixão.":"por paixão.","pro paixão,":"por paixão,",
+"um filho da puta esse filme,":"O_Filho_da_Puta, ~ ~ ~ esse filme,","o Roque Hudson,":"o Rocky_&_Hudson, ~","fosse ir para Alen, tu":"fosse... ~ ~ ~ Tu","fazeram?":"fazer?","uma essa época":"~ essa época"}
+cuts=[("01_erica-e-travessia",43.0,98.08),("02_homem-de-merda",98.08,140.72),("03_animacao-brasileira",159.6,203.4),
+("04_filmes-pra-mim-mesmo",283.74,338.46),("05_pagando-com-cerveja",361.22,408.24),("06_dinheiro-pro-alto",409.22,451.24)]
 only=sys.argv[1:]
-OV={'03':(157.69,212.35),'04':(212.30,262.20),'08':(447.78,489.47)}
+JUMP={'01':(45.35,47.35,44.3)}
+OV={'01':(43.19,98.35),'02':(98.30,141.12)}
 def ts(t): t=max(t,0); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 HDR="""[Script Info]
 ScriptType: v4.00+
@@ -31,7 +31,9 @@ for name,a,b in cuts:
   st=max(W[i][1]-0.15, W[i-1][2]+0.03 if i else 0)
   en=min(W[j][2]+0.4, W[j+1][1]-0.03 if j+1<len(W) else 1e9)
   st,en=OV.get(name[:2],(st,en))
-  ws=[[w[0],w[1]-st,w[2]-st] for w in W[i:j+1]]
+  J=JUMP.get(name[:2])
+  sh=lambda t:(t-st-((J[1]-J[0]) if J and t>=J[1]-0.05 else 0))
+  ws=[[w[0],sh(w[1]),sh(w[2])] for w in W[i:j+1]]
   txt=" ".join(w[0] for w in ws)
   for k,v in fix.items():
     if " " in k: txt=txt.replace(k,v)
@@ -39,10 +41,11 @@ for name,a,b in cuts:
   toks=txt.split(" "); assert len(toks)==len(ws),(name,len(toks),len(ws))
   for w,t in zip(ws,toks): w[0]=fix.get(t,t)
   ws=[w for w in ws if w[0]!='~']
+  for w in ws: w[0]=w[0].replace('_',' ')
   cap=True
   for w in ws:
     if cap: w[0]=w[0][0].upper()+w[0][1:]
-    cap=w[0][-1] in ".?!"
+    cap=w[0][-1] in ".?!" and not w[0].endswith("...")
   if ws[-1][0][-1] in ",;": ws[-1][0]=ws[-1][0][:-1]+"."
   elif ws[-1][0][-1] not in ".?!": ws[-1][0]+="."
   lines=[];cur=[]
@@ -62,9 +65,16 @@ for name,a,b in cuts:
     ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},D,,0,0,0,,{' '.join(x[0] for x in l)}")
   ass=S+f"out/{name}.ass"; open(ass,"w").write(HDR+"\n".join(ev)+"\n")
   open(S+f"out/{name}.txt","w").write("\n".join(' '.join(x[0] for x in l) for l in lines))
-  d=en-st
-  cmd=["ffmpeg","-v","error","-y","-ss",f"{st:.3f}","-t",f"{d:.3f}","-i",S+"dl/v.mp4",
+  d=en-st-((J[1]-J[0]) if J else 0)
+  cmd=["ffmpeg","-v","error","-y","-ss",f"{st:.3f}","-t",f"{d:.3f}","-i",S+"v.mp4",
    "-vf",f"crop=1080:1440:0:60,{TM},fps=30,ass={ass}","-af",f"afade=t=in:d=0.15,afade=t=out:st={d-0.3:.3f}:d=0.3",
    "-c:v","libx264","-crf","19","-preset","medium","-pix_fmt","yuv420p","-color_primaries","bt709","-color_trc","bt709","-colorspace","bt709",
    "-c:a","aac","-b:a","192k","-movflags","+faststart",S+f"out/{name}.mp4"]
+  if J:
+    j0,j1,fz=J; vf=cmd[cmd.index("-vf")+1]; af=cmd[cmd.index("-af")+1]
+    fc=(f"[0:v]trim=0:{fz-st},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={j0-fz}[v1];"
+        f"[0:a]atrim=0:{j0-st},asetpts=PTS-STARTPTS[a1];[1:v]setpts=PTS-STARTPTS[v2];[1:a]asetpts=PTS-STARTPTS[a2];"
+        f"[v1][a1][v2][a2]concat=n=2:v=1:a=1[cv][ca];[cv]{vf}[vo];[ca]{af}[ao]")
+    k=cmd.index("-ss"); cmd=cmd[:k]+["-ss",f"{st:.3f}","-t",f"{j0-st:.3f}","-i",S+"v.mp4","-ss",f"{j1:.3f}","-t",f"{en-j1:.3f}","-i",S+"v.mp4"]+cmd[k+6:]
+    k=cmd.index("-vf"); cmd=cmd[:k]+["-filter_complex",fc,"-map","[vo]","-map","[ao]"]+cmd[k+4:]
   subprocess.run(cmd,check=True); print(name,f"{st:.2f}-{en:.2f}",f"{d:.1f}s",flush=True)

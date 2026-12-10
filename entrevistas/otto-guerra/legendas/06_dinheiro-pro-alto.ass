@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:03.19,D,,0,0,0,,Eu tive a sorte de viver essa
+Dialogue: 0,0:00:03.19,0:00:06.47,D,,0,0,0,,época onde eu estava sem
+Dialogue: 0,0:00:06.47,0:00:07.69,D,,0,0,0,,grana, por exemplo,
+Dialogue: 0,0:00:07.69,0:00:09.25,D,,0,0,0,,tinha, digamos, dois mil no
+Dialogue: 0,0:00:09.25,0:00:10.79,D,,0,0,0,,banco e tinha oito pessoas na
+Dialogue: 0,0:00:10.79,0:00:12.93,D,,0,0,0,,produtora. O que fazer?
+Dialogue: 0,0:00:12.93,0:00:13.83,D,,0,0,0,,Aí eu fui no banco,
+Dialogue: 0,0:00:13.83,0:00:16.69,D,,0,0,0,,peguei os dois mil em notas de
+Dialogue: 0,0:00:16.69,0:00:18.41,D,,0,0,0,,cinco reais, ficou um bolo de
+Dialogue: 0,0:00:18.41,0:00:20.47,D,,0,0,0,,dinheiro, cheguei no estúdio
+Dialogue: 0,0:00:20.47,0:00:22.89,D,,0,0,0,,com aquele bolão de dinheiro,
+Dialogue: 0,0:00:22.89,0:00:24.43,D,,0,0,0,,dizia, eu vou apagar a luz,
+Dialogue: 0,0:00:24.43,0:00:25.85,D,,0,0,0,,vou jogar o dinheiro para cima
+Dialogue: 0,0:00:25.85,0:00:28.29,D,,0,0,0,,e quem pegar pegou.
+Dialogue: 0,0:00:28.29,0:00:31.11,D,,0,0,0,,É uma forma democrática de
+Dialogue: 0,0:00:31.11,0:00:32.27,D,,0,0,0,,distribuir o dinheiro.
+Dialogue: 0,0:00:33.89,0:00:34.89,D,,0,0,0,,Aí eu apaguei a luz,
+Dialogue: 0,0:00:34.89,0:00:36.79,D,,0,0,0,,joguei o dinheiro para cima,
+Dialogue: 0,0:00:37.33,0:00:38.77,D,,0,0,0,,aí guardei uma parte do meu
+Dialogue: 0,0:00:38.77,0:00:40.79,D,,0,0,0,,bolso. Não, mentira,
+Dialogue: 0,0:00:40.79,0:00:42.47,D,,0,0,0,,eu joguei todo para cima mesmo.

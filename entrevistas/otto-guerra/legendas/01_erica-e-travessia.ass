@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.67,D,,0,0,0,,Eu passei a admirar mais a
+Dialogue: 0,0:00:04.67,0:00:08.61,D,,0,0,0,,cultura do Nordeste a partir
+Dialogue: 0,0:00:08.61,0:00:09.51,D,,0,0,0,,do trabalho da Érica,
+Dialogue: 0,0:00:09.51,0:00:13.31,D,,0,0,0,,mas de fato, quando eu vi o
+Dialogue: 0,0:00:13.31,0:00:14.91,D,,0,0,0,,Travessia, o curta que ela fez
+Dialogue: 0,0:00:14.91,0:00:16.25,D,,0,0,0,,quando tinha 20 anos,
+Dialogue: 0,0:00:16.25,0:00:17.19,D,,0,0,0,,eu acho que fez sem saber
+Dialogue: 0,0:00:17.19,0:00:18.53,D,,0,0,0,,fazer, sem animar,
+Dialogue: 0,0:00:18.53,0:00:21.41,D,,0,0,0,,sem saber, fez por paixão.
+Dialogue: 0,0:00:21.41,0:00:24.63,D,,0,0,0,,Quando eu vi o filme eu fiquei
+Dialogue: 0,0:00:24.63,0:00:28.63,D,,0,0,0,,impressionado, emocionado até,
+Dialogue: 0,0:00:30.91,0:00:32.77,D,,0,0,0,,não sei porque, alguma coisa
+Dialogue: 0,0:00:32.77,0:00:38.09,D,,0,0,0,,de, sei lá, referências de
+Dialogue: 0,0:00:38.09,0:00:39.81,D,,0,0,0,,antepassados, uma coisa muito
+Dialogue: 0,0:00:39.81,0:00:42.15,D,,0,0,0,,absurda. Chorei vendo o
+Dialogue: 0,0:00:42.15,0:00:43.39,D,,0,0,0,,Travessia e ela tinha
+Dialogue: 0,0:00:43.39,0:00:44.75,D,,0,0,0,,vergonha, até hoje ela não
+Dialogue: 0,0:00:44.75,0:00:45.77,D,,0,0,0,,mostra esse filme,
+Dialogue: 0,0:00:46.45,0:00:47.95,D,,0,0,0,,mas é alguma coisa que eu não
+Dialogue: 0,0:00:47.95,0:00:52.11,D,,0,0,0,,sei de onde veio, mas foi uma
+Dialogue: 0,0:00:52.11,0:00:53.19,D,,0,0,0,,mudança radical.

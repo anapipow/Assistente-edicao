@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.09,D,,0,0,0,,Nosso contrato aí,
+Dialogue: 0,0:00:01.09,0:00:01.95,D,,0,0,0,,Pedrinho, foi de não fazer
+Dialogue: 0,0:00:01.95,0:00:02.75,D,,0,0,0,,novela, sabe?
+Dialogue: 0,0:00:02.75,0:00:03.71,D,,0,0,0,,Então a gente ficou o tempo
+Dialogue: 0,0:00:03.71,0:00:06.19,D,,0,0,0,,todo pensando em como poderia
+Dialogue: 0,0:00:06.19,0:00:07.53,D,,0,0,0,,fazer isso. A gente não tinha
+Dialogue: 0,0:00:07.53,0:00:08.79,D,,0,0,0,,muito recurso.
+Dialogue: 0,0:00:09.51,0:00:10.13,D,,0,0,0,,Então a gente não tem
+Dialogue: 0,0:00:10.13,0:00:10.93,D,,0,0,0,,travellings. Você vê que tem
+Dialogue: 0,0:00:10.93,0:00:12.17,D,,0,0,0,,três travellings no filme,
+Dialogue: 0,0:00:12.17,0:00:13.83,D,,0,0,0,,curtos de cinco trilhos.
+Dialogue: 0,0:00:14.41,0:00:15.95,D,,0,0,0,,Então a gente não tinha grua.
+Dialogue: 0,0:00:15.95,0:00:17.43,D,,0,0,0,,A gente não usa drone.
+Dialogue: 0,0:00:17.43,0:00:18.39,D,,0,0,0,,A gente, sabe?
+Dialogue: 0,0:00:18.39,0:00:19.33,D,,0,0,0,,Foi um filme realmente com
+Dialogue: 0,0:00:19.33,0:00:21.47,D,,0,0,0,,câmera, tripé e camarada na mão.
+Dialogue: 0,0:00:21.47,0:00:22.81,D,,0,0,0,,Foi feito dessa maneira.

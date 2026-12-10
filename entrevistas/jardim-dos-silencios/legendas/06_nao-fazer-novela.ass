@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.85,D,,0,0,0,,E eu, com o Pedrinho,
+Dialogue: 0,0:00:00.85,0:00:01.63,D,,0,0,0,,a gente falou uma coisa muito
+Dialogue: 0,0:00:01.63,0:00:02.13,D,,0,0,0,,interessante.
+Dialogue: 0,0:00:02.13,0:00:03.03,D,,0,0,0,,A gente falou, a gente não
+Dialogue: 0,0:00:03.03,0:00:05.15,D,,0,0,0,,quer fazer uma novela.
+Dialogue: 0,0:00:05.15,0:00:06.91,D,,0,0,0,,E a novela, ela, de alguma
+Dialogue: 0,0:00:06.91,0:00:08.61,D,,0,0,0,,maneira, existe uma
+Dialogue: 0,0:00:08.61,0:00:09.85,D,,0,0,0,,articulação de plano e
+Dialogue: 0,0:00:09.85,0:00:10.95,D,,0,0,0,,contraplano que a gente faz no
+Dialogue: 0,0:00:10.95,0:00:12.29,D,,0,0,0,,cinema, que é uma linguagem
+Dialogue: 0,0:00:12.29,0:00:13.37,D,,0,0,0,,que a gente aprende logo pelo
+Dialogue: 0,0:00:13.37,0:00:14.65,D,,0,0,0,,repertório. A gente vê.
+Dialogue: 0,0:00:14.65,0:00:15.37,D,,0,0,0,,A pessoa está falando,
+Dialogue: 0,0:00:15.37,0:00:16.29,D,,0,0,0,,então tem um plano.
+Dialogue: 0,0:00:16.29,0:00:17.05,D,,0,0,0,,A pessoa fala, corta,
+Dialogue: 0,0:00:17.05,0:00:19.35,D,,0,0,0,,contraplano. Eu não queria isso.
+Dialogue: 0,0:00:19.35,0:00:19.97,D,,0,0,0,,Então, assim, tem vários
+Dialogue: 0,0:00:19.97,0:00:21.19,D,,0,0,0,,momentos que você não vê a
+Dialogue: 0,0:00:21.19,0:00:22.33,D,,0,0,0,,pessoa que está falando,
+Dialogue: 0,0:00:22.33,0:00:23.47,D,,0,0,0,,é o contrário.

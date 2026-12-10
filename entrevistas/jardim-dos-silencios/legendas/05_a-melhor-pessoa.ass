@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.61,D,,0,0,0,,Cara, isso é uma parceria de
+Dialogue: 0,0:00:01.61,0:00:02.35,D,,0,0,0,,Pedrinho, né?
+Dialogue: 0,0:00:02.35,0:00:03.51,D,,0,0,0,,Que é o Pedrinho Semanovschi,
+Dialogue: 0,0:00:03.51,0:00:04.25,D,,0,0,0,,que é meu parceiro,
+Dialogue: 0,0:00:04.25,0:00:05.63,D,,0,0,0,,meu sócio, meu amigo,
+Dialogue: 0,0:00:05.63,0:00:06.29,D,,0,0,0,,um dos melhores amigos que eu
+Dialogue: 0,0:00:06.29,0:00:07.77,D,,0,0,0,,tenho na minha vida.
+Dialogue: 0,0:00:07.77,0:00:09.09,D,,0,0,0,,A gente é muito coligado,
+Dialogue: 0,0:00:09.09,0:00:10.23,D,,0,0,0,,a gente se ama muito,
+Dialogue: 0,0:00:10.23,0:00:10.99,D,,0,0,0,,né? Eu acho que o cinema tem
+Dialogue: 0,0:00:10.99,0:00:12.53,D,,0,0,0,,que ter amor, né?
+Dialogue: 0,0:00:12.53,0:00:13.33,D,,0,0,0,,Acho que a arte tem que ter
+Dialogue: 0,0:00:13.33,0:00:16.09,D,,0,0,0,,amor, né? Eu não sou um técnico.
+Dialogue: 0,0:00:16.09,0:00:17.45,D,,0,0,0,,Eu não escolho a minha equipe
+Dialogue: 0,0:00:17.45,0:00:19.31,D,,0,0,0,,pelo melhor fotógrafo.
+Dialogue: 0,0:00:19.31,0:00:20.47,D,,0,0,0,,Eu não quero o melhor fotógrafo.
+Dialogue: 0,0:00:20.47,0:00:22.81,D,,0,0,0,,Eu quero a melhor pessoa pra
+Dialogue: 0,0:00:22.81,0:00:23.81,D,,0,0,0,,ser um fotógrafo, sabe?
+Dialogue: 0,0:00:23.81,0:00:24.61,D,,0,0,0,,Então, essa que é a minha
+Dialogue: 0,0:00:24.61,0:00:25.57,D,,0,0,0,,busca dentro dessa história
+Dialogue: 0,0:00:25.57,0:00:27.37,D,,0,0,0,,daqui. A gente teve sorte de
+Dialogue: 0,0:00:27.37,0:00:28.73,D,,0,0,0,,Marcinho, que é o colorista do
+Dialogue: 0,0:00:28.73,0:00:30.79,D,,0,0,0,,filme, que pirou no filme.
+Dialogue: 0,0:00:30.79,0:00:32.39,D,,0,0,0,,E a gente... Pô, ele tem uma
+Dialogue: 0,0:00:32.39,0:00:33.13,D,,0,0,0,,paixão pelo filme,
+Dialogue: 0,0:00:33.13,0:00:34.71,D,,0,0,0,,o Edson Secco, que foi um cara
+Dialogue: 0,0:00:34.71,0:00:35.49,D,,0,0,0,,que entrou, assim,
+Dialogue: 0,0:00:35.49,0:00:37.85,D,,0,0,0,,que... Eu senti que o filme
+Dialogue: 0,0:00:37.85,0:00:38.57,D,,0,0,0,,foi feito por pessoas
+Dialogue: 0,0:00:38.57,0:00:40.03,D,,0,0,0,,apaixonadas. As pessoas foram
+Dialogue: 0,0:00:40.03,0:00:41.29,D,,0,0,0,,se apaixonando pelo filme.
+Dialogue: 0,0:00:41.29,0:00:42.31,D,,0,0,0,,Desde Fabrício, quando eu
+Dialogue: 0,0:00:42.31,0:00:43.21,D,,0,0,0,,falei do roteiro pra ele,
+Dialogue: 0,0:00:43.21,0:00:44.57,D,,0,0,0,,eu contando a história,
+Dialogue: 0,0:00:44.57,0:00:45.89,D,,0,0,0,,ele chorou. Aí eu falei,
+Dialogue: 0,0:00:45.89,0:00:47.83,D,,0,0,0,,opa, sabe? Aí as pessoas
+Dialogue: 0,0:00:47.83,0:00:48.87,D,,0,0,0,,começaram a...
+Dialogue: 0,0:00:48.87,0:00:51.41,D,,0,0,0,,Eliane, que se emocionou e
+Dialogue: 0,0:00:51.41,0:00:52.63,D,,0,0,0,,entrou também no projeto.
+Dialogue: 0,0:00:52.63,0:00:53.17,D,,0,0,0,,Então, na verdade,
+Dialogue: 0,0:00:53.17,0:00:55.37,D,,0,0,0,,é um filme que acho que fomos
+Dialogue: 0,0:00:55.37,0:00:56.11,D,,0,0,0,,cativando, sabe?
+Dialogue: 0,0:00:56.11,0:00:57.19,D,,0,0,0,,A gente foi cativando um pouco
+Dialogue: 0,0:00:57.19,0:00:58.05,D,,0,0,0,,as pessoas.

@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.66,D,,0,0,0,,Pra você ter uma ideia,
+Dialogue: 0,0:00:00.66,0:00:01.76,D,,0,0,0,,eu mostrei meu filme a
+Dialogue: 0,0:00:01.76,0:00:02.82,D,,0,0,0,,primeira vez pra meu filho,
+Dialogue: 0,0:00:02.82,0:00:03.46,D,,0,0,0,,a gente fez uma sessão lá em
+Dialogue: 0,0:00:03.46,0:00:05.50,D,,0,0,0,,Salvador. Meu filho,
+Dialogue: 0,0:00:05.50,0:00:06.52,D,,0,0,0,,infelizmente, é dessa galera
+Dialogue: 0,0:00:06.52,0:00:08.52,D,,0,0,0,,da internet. De repente,
+Dialogue: 0,0:00:09.34,0:00:10.20,D,,0,0,0,,eu vi, depois de meia hora ele
+Dialogue: 0,0:00:10.20,0:00:11.98,D,,0,0,0,,tava já assim, olhando pra
+Dialogue: 0,0:00:11.98,0:00:12.74,D,,0,0,0,,cima, e depois eu falei,
+Dialogue: 0,0:00:12.74,0:00:15.08,D,,0,0,0,,filhão, qual foi isso?
+Dialogue: 0,0:00:15.08,0:00:16.58,D,,0,0,0,,Você tá de sacanagem com o teu
+Dialogue: 0,0:00:16.58,0:00:17.90,D,,0,0,0,,pai, velho? Não, né?
+Dialogue: 0,0:00:17.90,0:00:18.82,D,,0,0,0,,E aí ele mesmo falou,
+Dialogue: 0,0:00:18.82,0:00:20.58,D,,0,0,0,,é pai, eu preciso realmente
+Dialogue: 0,0:00:20.58,0:00:22.04,D,,0,0,0,,entender o tempo, porque o
+Dialogue: 0,0:00:22.04,0:00:22.80,D,,0,0,0,,celular tá mentindo.
+Dialogue: 0,0:00:22.80,0:00:24.84,D,,0,0,0,,É isso, né? A gente tá num
+Dialogue: 0,0:00:24.84,0:00:27.04,D,,0,0,0,,conflito em relação aos tempos
+Dialogue: 0,0:00:27.04,0:00:28.08,D,,0,0,0,,das coisas, né?
+Dialogue: 0,0:00:30.50,0:00:32.96,D,,0,0,0,,Exato. E às vezes você tá com
+Dialogue: 0,0:00:32.96,0:00:34.78,D,,0,0,0,,um pensamento super importante
+Dialogue: 0,0:00:34.78,0:00:36.40,D,,0,0,0,,na tua vida, e aí o celular
+Dialogue: 0,0:00:36.40,0:00:37.50,D,,0,0,0,,toca, ou alguém manda uma
+Dialogue: 0,0:00:37.50,0:00:38.74,D,,0,0,0,,mensagem, e aquele pensamento
+Dialogue: 0,0:00:38.74,0:00:40.86,D,,0,0,0,,vai embora. Isso é muito
+Dialogue: 0,0:00:40.86,0:00:41.98,D,,0,0,0,,louco, assim, sabe?
+Dialogue: 0,0:00:41.98,0:00:42.90,D,,0,0,0,,Então, eu acho que a gente tá
+Dialogue: 0,0:00:42.90,0:00:44.28,D,,0,0,0,,sendo meio que controlado por
+Dialogue: 0,0:00:44.28,0:00:46.40,D,,0,0,0,,algoritmos, e esse filme,
+Dialogue: 0,0:00:46.40,0:00:47.12,D,,0,0,0,,de alguma maneira,
+Dialogue: 0,0:00:47.12,0:00:49.04,D,,0,0,0,,ele busca resistir um pouco a
+Dialogue: 0,0:00:49.04,0:00:50.02,D,,0,0,0,,esse tempo, né?

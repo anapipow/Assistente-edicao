@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.68,D,,0,0,0,,Eu tenho alguns amigos meus
+Dialogue: 0,0:00:01.68,0:00:03.60,D,,0,0,0,,que estão perdendo pessoas.
+Dialogue: 0,0:00:03.60,0:00:04.36,D,,0,0,0,,É engraçado isso.
+Dialogue: 0,0:00:04.36,0:00:06.26,D,,0,0,0,,Eu virei um conselheiro desse
+Dialogue: 0,0:00:06.26,0:00:07.70,D,,0,0,0,,lugar. Eu falo assim,
+Dialogue: 0,0:00:07.70,0:00:09.22,D,,0,0,0,,cara, planta uma árvore.
+Dialogue: 0,0:00:09.22,0:00:09.98,D,,0,0,0,,Eu ligo para as pessoas e
+Dialogue: 0,0:00:09.98,0:00:10.80,D,,0,0,0,,falo, cara, você está
+Dialogue: 0,0:00:10.80,0:00:12.18,D,,0,0,0,,plantando uma árvore para ela
+Dialogue: 0,0:00:12.18,0:00:13.58,D,,0,0,0,,num lugar que você vai vê-la,
+Dialogue: 0,0:00:13.58,0:00:15.90,D,,0,0,0,,sabe? No dia do aniversário
+Dialogue: 0,0:00:15.90,0:00:17.10,D,,0,0,0,,dela, faz a comida que ela
+Dialogue: 0,0:00:17.10,0:00:20.34,D,,0,0,0,,mais gostava e convida a galera.
+Dialogue: 0,0:00:20.34,0:00:21.30,D,,0,0,0,,Porque é uma maneira de você
+Dialogue: 0,0:00:21.30,0:00:23.04,D,,0,0,0,,tornar vivas aquelas memórias.
+Dialogue: 0,0:00:23.04,0:00:24.30,D,,0,0,0,,Só é vivo quem não é lembrado.
+Dialogue: 0,0:00:24.30,0:00:25.16,D,,0,0,0,,Ou só é morto quem não é
+Dialogue: 0,0:00:25.16,0:00:26.60,D,,0,0,0,,lembrado, né?
+Dialogue: 0,0:00:26.60,0:00:28.04,D,,0,0,0,,A gente que é lembrado...
+Dialogue: 0,0:00:28.04,0:00:29.40,D,,0,0,0,,Você acabou de lembrar dela.
+Dialogue: 0,0:00:29.40,0:00:30.86,D,,0,0,0,,Então ela está viva,
+Dialogue: 0,0:00:30.86,0:00:32.58,D,,0,0,0,,né? Então é isso, essa questão
+Dialogue: 0,0:00:32.58,0:00:33.82,D,,0,0,0,,da materialidade desse
+Dialogue: 0,0:00:33.82,0:00:35.10,D,,0,0,0,,materialismo racional que a
+Dialogue: 0,0:00:35.10,0:00:36.04,D,,0,0,0,,gente tem de...
+Dialogue: 0,0:00:36.04,0:00:36.98,D,,0,0,0,,Ah, eu não estou pegando,
+Dialogue: 0,0:00:36.98,0:00:37.78,D,,0,0,0,,então eu não estou aqui.
+Dialogue: 0,0:00:37.78,0:00:39.60,D,,0,0,0,,Não, está aqui sim.
+Dialogue: 0,0:00:39.60,0:00:40.86,D,,0,0,0,,E eu acho que o filme traz
+Dialogue: 0,0:00:40.86,0:00:41.78,D,,0,0,0,,isso sim.

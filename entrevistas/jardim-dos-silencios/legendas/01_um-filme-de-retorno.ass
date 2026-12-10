@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.37,D,,0,0,0,,Esse filme é um filme que fala
+Dialogue: 0,0:00:02.37,0:00:05.05,D,,0,0,0,,um pouco de ancestralidade,
+Dialogue: 0,0:00:05.05,0:00:07.49,D,,0,0,0,,de retornos, de reconciliações.
+Dialogue: 0,0:00:08.37,0:00:10.11,D,,0,0,0,,Eu acho que a nossa história,
+Dialogue: 0,0:00:10.11,0:00:11.23,D,,0,0,0,,a história do Brasil de uma
+Dialogue: 0,0:00:11.23,0:00:12.45,D,,0,0,0,,maneira geral, é uma história
+Dialogue: 0,0:00:12.45,0:00:14.19,D,,0,0,0,,muito marcada pela violência.
+Dialogue: 0,0:00:14.71,0:00:16.31,D,,0,0,0,,E a violência, ela sempre
+Dialogue: 0,0:00:16.31,0:00:17.61,D,,0,0,0,,deixa consequências.
+Dialogue: 0,0:00:18.29,0:00:19.05,D,,0,0,0,,E essas consequências,
+Dialogue: 0,0:00:19.05,0:00:20.47,D,,0,0,0,,às vezes, são desuniões,
+Dialogue: 0,0:00:20.47,0:00:21.65,D,,0,0,0,,são afastamentos mesmo.
+Dialogue: 0,0:00:21.65,0:00:22.69,D,,0,0,0,,Eu acho que o filme,
+Dialogue: 0,0:00:22.69,0:00:25.05,D,,0,0,0,,ele fala do contrário do
+Dialogue: 0,0:00:25.05,0:00:25.89,D,,0,0,0,,afastamento, né?
+Dialogue: 0,0:00:25.89,0:00:27.77,D,,0,0,0,,Ele fala do retorno,
+Dialogue: 0,0:00:27.77,0:00:28.85,D,,0,0,0,,é um filme de retorno,
+Dialogue: 0,0:00:28.85,0:00:31.51,D,,0,0,0,,né? É um personagem que foi
+Dialogue: 0,0:00:31.51,0:00:33.27,D,,0,0,0,,obrigado a sair daqui,
+Dialogue: 0,0:00:33.27,0:00:34.61,D,,0,0,0,,expulso do Brasil por conta da
+Dialogue: 0,0:00:34.61,0:00:38.09,D,,0,0,0,,ditadura, e volta pra cá pra
+Dialogue: 0,0:00:38.09,0:00:39.53,D,,0,0,0,,se reencontrar diante dos
+Dialogue: 0,0:00:39.53,0:00:41.77,D,,0,0,0,,dele, diante da ancestralidade
+Dialogue: 0,0:00:41.77,0:00:43.63,D,,0,0,0,,dele. E eu falo muito com o
+Dialogue: 0,0:00:43.63,0:00:45.95,D,,0,0,0,,Fabrício, quem seria Tuã no
+Dialogue: 0,0:00:45.95,0:00:47.19,D,,0,0,0,,futuro? Ele seria um pai de
+Dialogue: 0,0:00:47.19,0:00:48.69,D,,0,0,0,,santo, ele vai tomar conta
+Dialogue: 0,0:00:48.69,0:00:49.95,D,,0,0,0,,daquele terreiro, ele vai
+Dialogue: 0,0:00:49.95,0:00:51.05,D,,0,0,0,,reformar aquilo, né?
+Dialogue: 0,0:00:51.05,0:00:54.61,D,,0,0,0,,Então, é um filme meio de
+Dialogue: 0,0:00:54.61,0:00:56.31,D,,0,0,0,,resistência também, né?

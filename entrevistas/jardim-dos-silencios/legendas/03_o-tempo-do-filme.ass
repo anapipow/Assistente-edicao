@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.11,D,,0,0,0,,Meu amigo Mocarzel,
+Dialogue: 0,0:00:02.11,0:00:03.29,D,,0,0,0,,ele quando viu lá na Mostra de
+Dialogue: 0,0:00:03.29,0:00:04.85,D,,0,0,0,,São Paulo, falou uma coisa
+Dialogue: 0,0:00:04.85,0:00:05.87,D,,0,0,0,,muito interessante pra mim.
+Dialogue: 0,0:00:05.87,0:00:07.37,D,,0,0,0,,Ele falou assim, Henrique,
+Dialogue: 0,0:00:07.37,0:00:09.41,D,,0,0,0,,seu filme, ele tem uma
+Dialogue: 0,0:00:09.41,0:00:10.95,D,,0,0,0,,tessitura de costura de
+Dialogue: 0,0:00:10.95,0:00:12.65,D,,0,0,0,,afetos, de costura de
+Dialogue: 0,0:00:12.65,0:00:14.45,D,,0,0,0,,relações, que você só consegue
+Dialogue: 0,0:00:14.45,0:00:16.81,D,,0,0,0,,com o tempo. O tempo mesmo,
+Dialogue: 0,0:00:16.81,0:00:18.09,D,,0,0,0,,o tempo como ele é o tempo,
+Dialogue: 0,0:00:18.09,0:00:19.91,D,,0,0,0,,não o tempo acelerado,
+Dialogue: 0,0:00:19.91,0:00:22.95,D,,0,0,0,,né? Não o tempo da violência,
+Dialogue: 0,0:00:22.95,0:00:24.29,D,,0,0,0,,que sempre a violência é algo
+Dialogue: 0,0:00:24.29,0:00:26.59,D,,0,0,0,,rápido, né? A violência tem
+Dialogue: 0,0:00:26.59,0:00:28.45,D,,0,0,0,,essa pegada, né?
+Dialogue: 0,0:00:29.79,0:00:31.43,D,,0,0,0,,E a compreensão, a
+Dialogue: 0,0:00:31.43,0:00:35.77,D,,0,0,0,,ancestralidade, as questões de
+Dialogue: 0,0:00:35.77,0:00:37.55,D,,0,0,0,,religares, elas têm um outro
+Dialogue: 0,0:00:37.55,0:00:38.63,D,,0,0,0,,tempo, elas precisam de um
+Dialogue: 0,0:00:38.63,0:00:40.13,D,,0,0,0,,outro tempo mesmo.
+Dialogue: 0,0:00:40.13,0:00:41.67,D,,0,0,0,,E eu sinto assim, eu sabia que
+Dialogue: 0,0:00:41.67,0:00:42.39,D,,0,0,0,,era um filme arriscado,
+Dialogue: 0,0:00:42.39,0:00:43.83,D,,0,0,0,,e é um filme arriscado por
+Dialogue: 0,0:00:43.83,0:00:44.99,D,,0,0,0,,causa disso, porque as pessoas
+Dialogue: 0,0:00:44.99,0:00:46.53,D,,0,0,0,,estão esperando que logo no
+Dialogue: 0,0:00:46.53,0:00:48.55,D,,0,0,0,,início exista algo que...
+Dialogue: 0,0:00:48.55,0:00:50.09,D,,0,0,0,,E como é que vai ser?
+Dialogue: 0,0:00:50.09,0:00:51.79,D,,0,0,0,,Então assim, meu filme não,
+Dialogue: 0,0:00:51.79,0:00:54.79,D,,0,0,0,,meu filme é um convite a você.

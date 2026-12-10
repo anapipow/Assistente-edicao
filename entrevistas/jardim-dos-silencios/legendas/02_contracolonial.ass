@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.65,D,,0,0,0,,Como Cristina Amaral falou pra
+Dialogue: 0,0:00:01.65,0:00:02.61,D,,0,0,0,,mim um dia, que eu mostrei pra
+Dialogue: 0,0:00:02.61,0:00:04.47,D,,0,0,0,,ela, ela falou, Henrique,
+Dialogue: 0,0:00:04.47,0:00:06.81,D,,0,0,0,,você tem um, nos seus filmes,
+Dialogue: 0,0:00:06.81,0:00:07.73,D,,0,0,0,,tem uma coisa muito
+Dialogue: 0,0:00:07.73,0:00:08.93,D,,0,0,0,,contracolonial.
+Dialogue: 0,0:00:08.93,0:00:10.11,D,,0,0,0,,E eu não faço isso na
+Dialogue: 0,0:00:10.11,0:00:11.57,D,,0,0,0,,intenção, eu juro a você,
+Dialogue: 0,0:00:11.57,0:00:14.57,D,,0,0,0,,é muito mais pela intuição do
+Dialogue: 0,0:00:14.57,0:00:15.81,D,,0,0,0,,fazer, sabe? Pelo que me
+Dialogue: 0,0:00:15.81,0:00:18.37,D,,0,0,0,,motiva, pelo que me indigna,
+Dialogue: 0,0:00:18.37,0:00:19.99,D,,0,0,0,,né? A partir daquilo,
+Dialogue: 0,0:00:19.99,0:00:21.09,D,,0,0,0,,a ditadura militar é um
+Dialogue: 0,0:00:21.09,0:00:21.93,D,,0,0,0,,assunto que me indigna.
+Dialogue: 0,0:00:21.93,0:00:23.65,D,,0,0,0,,Então, tem quatro filmes sobre
+Dialogue: 0,0:00:23.65,0:00:24.85,D,,0,0,0,,ditadura militar, e esse,
+Dialogue: 0,0:00:24.85,0:00:25.45,D,,0,0,0,,de alguma maneira,
+Dialogue: 0,0:00:25.45,0:00:27.59,D,,0,0,0,,é o quinto que acaba
+Dialogue: 0,0:00:27.59,0:00:30.03,D,,0,0,0,,dialogando com o tema.

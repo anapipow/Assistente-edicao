@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.23,D,,0,0,0,,Eu fiz uma série uns três anos
+Dialogue: 0,0:00:03.23,0:00:04.31,D,,0,0,0,,atrás chamada Seculares,
+Dialogue: 0,0:00:04.31,0:00:05.55,D,,0,0,0,,o mundo é mais de 100,
+Dialogue: 0,0:00:05.55,0:00:07.07,D,,0,0,0,,onde eu entrevistei 53 pessoas
+Dialogue: 0,0:00:07.07,0:00:08.81,D,,0,0,0,,com mais de 100 anos de idade.
+Dialogue: 0,0:00:08.81,0:00:09.61,D,,0,0,0,,Um dos assuntos muito
+Dialogue: 0,0:00:09.61,0:00:10.63,D,,0,0,0,,trabalhados que eu tive na
+Dialogue: 0,0:00:10.63,0:00:11.89,D,,0,0,0,,série foi a morte.
+Dialogue: 0,0:00:11.89,0:00:13.15,D,,0,0,0,,Eu conversava muito sobre a
+Dialogue: 0,0:00:13.15,0:00:13.63,D,,0,0,0,,morte com elas.
+Dialogue: 0,0:00:13.63,0:00:14.95,D,,0,0,0,,E eram pessoas que estavam
+Dialogue: 0,0:00:14.95,0:00:18.23,D,,0,0,0,,110, 108, 107.
+Dialogue: 0,0:00:18.23,0:00:19.55,D,,0,0,0,,E assim foi muito interessante
+Dialogue: 0,0:00:19.55,0:00:21.87,D,,0,0,0,,entender, sabe, esse lugar.
+Dialogue: 0,0:00:21.87,0:00:22.73,D,,0,0,0,,Gilberto Gil também...
+Dialogue: 0,0:00:22.73,0:00:23.65,D,,0,0,0,,Eu fiz o filme Dorivando
+Dialogue: 0,0:00:23.65,0:00:24.85,D,,0,0,0,,Saravá e quando eu entrevistei
+Dialogue: 0,0:00:24.85,0:00:26.43,D,,0,0,0,,ele, ele tinha acabado de
+Dialogue: 0,0:00:26.43,0:00:27.43,D,,0,0,0,,quase morrer.
+Dialogue: 0,0:00:27.43,0:00:28.57,D,,0,0,0,,Na entrevista a gente acabou
+Dialogue: 0,0:00:28.57,0:00:30.35,D,,0,0,0,,fazendo uma onda falando muito
+Dialogue: 0,0:00:30.35,0:00:31.59,D,,0,0,0,,sobre a morte, sabe?
+Dialogue: 0,0:00:31.59,0:00:32.31,D,,0,0,0,,Então eu acho que a gente
+Dialogue: 0,0:00:32.31,0:00:33.39,D,,0,0,0,,precisa falar mais sobre os
+Dialogue: 0,0:00:33.39,0:00:35.25,D,,0,0,0,,assuntos, tornar mais leves
+Dialogue: 0,0:00:35.25,0:00:37.13,D,,0,0,0,,eles, assim, sabe?
+Dialogue: 0,0:00:37.13,0:00:38.33,D,,0,0,0,,Cantar também quando as
+Dialogue: 0,0:00:38.33,0:00:39.73,D,,0,0,0,,pessoas morrem, né?
+Dialogue: 0,0:00:39.73,0:00:40.93,D,,0,0,0,,Não é beber o morto,
+Dialogue: 0,0:00:40.93,0:00:43.71,D,,0,0,0,,mas é... É festejar esse
+Dialogue: 0,0:00:43.71,0:00:45.21,D,,0,0,0,,lugar, a vida delas,
+Dialogue: 0,0:00:45.21,0:00:46.89,D,,0,0,0,,né? É isso.

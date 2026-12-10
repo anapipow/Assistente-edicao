@@ -22,9 +22,10 @@ Sempre **pesquisar o filme na web** (sinopse, elenco, festival) antes de manchet
 - **Legenda embutida (.ass):** fonte Montserrat Bold (peso 700; instanciar da variável do Google Fonts com fontTools, família "Montserrat CN Bold"), `PlayResX 216 / PlayResY 288`, `Fontsize 11`, branco, contorno 0.7, sombra 0.3, `MarginV 26`, uma linha (~30 caracteres). Maiúscula no início do corte e após . ? !; terminar com ponto final. Corrigir nomes próprios, manter a fala. Script: `ferramentas/gerar_legenda.py`. Entrevista em outra língua: legenda traduzida para PT (`ferramentas/legenda_traduzida.py`).
 
 ## Manchetes (o que ela aprovou)
-- Jornalísticas, **sem aspas** como padrão; concretas, nada abstrato; focadas no enredo real do filme (pesquisar!).
+- Jornalísticas, **sem aspas** (evitar sempre); concretas, nada abstrato; focadas no enredo real do filme (pesquisar!).
 - Repertório Mídia NINJA: "Três temas: filme leva X ao festival" (ex.: *Circo, luto e sonho: "Coração de Lona" leva o Agreste pernambucano ao Fest Aruanda*); "'Aspa', diz Fulana, função, no festival"; frase direta com o festival.
 - Se o nome do filme já vai no chapéu, não repetir na manchete.
+- Linha aprovada (Jardim dos Silêncios): "Com <elenco>, filme <origem> sobre <tema> <ação> <festival>".
 
 ## Texto do post
 - 1º parágrafo: contexto (festival + "a Cine Ninja conversou com **Nome**…"), **sem abrir com aspas**, termina com 🎬.

@@ -52,10 +52,12 @@ Entrevista de 8min57s, vertical (iPhone HDR → convertido para cor normal nos c
 
 Sugestão de ordem no carrossel: 1 → 2 → 4 → 3 → 5 → 9 (ou 8).
 
-## Manchetes
-1. Exílio, ancestralidade e terreiro: "Jardim dos Silêncios" leva a volta de um filho da ditadura ao Fest Aruanda
-2. Henrique Dantas leva ao Aruanda "Jardim dos Silêncios", sobre um médico exilado na infância que volta à Bahia
-3. "O celular tá mentindo": Henrique Dantas defende o tempo lento em "Jardim dos Silêncios"
-4. "Nos meus filmes tem uma coisa contracolonial", diz Henrique Dantas, diretor de "Jardim dos Silêncios", no Fest Aruanda
-5. Com Fabrício Boliveira e Helena Ignez, filme baiano sobre ditadura e retorno disputa a competitiva do Aruanda
-6. Sem grua, sem drone e sem novela: Henrique Dantas conta como filmou "Jardim dos Silêncios"
+## Manchetes (linha aprovada: elenco + filme baiano + tema + festival, sem aspas)
+1. Com Fabrício Boliveira e Helena Ignez, filme baiano sobre ditadura e retorno disputa a competitiva do Aruanda
+2. Com Fabrício Boliveira e Helena Ignez, filme baiano acompanha um filho do exílio que volta à Bahia
+3. Com Fabrício Boliveira e Helena Ignez, Henrique Dantas leva ao Aruanda filme sobre exílio, ancestralidade e terreiro
+4. Com Fabrício Boliveira e Helena Ignez, filme baiano sobre ditadura e ancestralidade chega ao Fest Aruanda
+5. Com Fabrício Boliveira e Helena Ignez, filme baiano leva ao Aruanda a volta de um médico exilado na infância a Ilhéus
+6. Com Fabrício Boliveira e Helena Ignez, primeiro longa de ficção de Henrique Dantas leva a ditadura ao Fest Aruanda
+7. Fabrício Boliveira e Helena Ignez vivem neto e avó em filme baiano sobre exílio e ditadura no Fest Aruanda
+8. Com Fabrício Boliveira e Helena Ignez, filme baiano sobre segredos de família e ditadura disputa a competitiva nordestina do Aruanda

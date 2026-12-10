@@ -88,3 +88,15 @@ Sem o festival:
 8. Com Matheus Nachtergaele na voz do cachorro Bacalhau, animação vira road movie em busca do pai
 9. Animação brasileira premiada em Zagreb acompanha jovem que deixa a cidade natal atrás do pai e do mar
 10. Quatro diretores, um road movie: animação brasileira acompanha filho de bordel em busca do pai
+
+### Rodada 4 (sem festival, sem atribuir só ao Otto)
+1. Bordel, estrada e mar: animação brasileira acompanha um jovem em busca do pai
+2. Rejeitado pela cidade, filho da dona de um bordel sai em busca do pai que nunca conheceu
+3. Com Matheus Nachtergaele no elenco de vozes, animação brasileira leva um filho de bordel à estrada
+4. Animação brasileira transforma o xingamento mais comum do país em road movie sobre a busca do pai
+5. Entre o bordel da mãe e o mar que nunca viu, jovem cai na estrada em animação brasileira
+6. Da estreia em Annecy ao prêmio em Zagreb, animação brasileira conta a jornada de um filho de bordel
+7. Um jovem, um cachorro e a estrada: animação brasileira parte em busca do pai e do mar
+8. Animação brasileira faz do sertão o caminho de um jovem atrás do pai e do mar
+9. Em animação brasileira, filho da dona de um bordel enfrenta o preconceito da cidade e parte atrás do pai
+10. Busca pelo pai, desejo de ver o mar: animação brasileira aposta no road movie com humor e afeto

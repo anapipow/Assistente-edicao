@@ -26,6 +26,7 @@ Sempre **pesquisar o filme na web** (sinopse, elenco, festival) antes de manchet
 - Repertório Mídia NINJA: "Três temas: filme leva X ao festival" (ex.: *Circo, luto e sonho: "Coração de Lona" leva o Agreste pernambucano ao Fest Aruanda*); "'Aspa', diz Fulana, função, no festival"; frase direta com o festival.
 - Se o nome do filme já vai no chapéu, não repetir na manchete.
 - Linha aprovada (Jardim dos Silêncios): "Com <elenco>, filme <origem> sobre <tema> <ação> <festival>".
+- Filme com codireção: não atribuir a um só diretor na manchete (ex.: "animação brasileira", não "animação de Otto Guerra").
 
 ## Texto do post
 - 1º parágrafo: contexto (festival + "a Cine Ninja conversou com **Nome**…"), **sem abrir com aspas**, termina com 🎬.

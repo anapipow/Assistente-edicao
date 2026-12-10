@@ -73,3 +73,18 @@ Sem o festival:
 8. Otto Guerra divide a direção com Érica Maradona, Tania Anaya e Sávio Leite em animação sobre um jovem em busca do pai
 9. Xingado pela cidade, filho da dona de um bordel cai na estrada atrás do pai na animação de Otto Guerra
 10. Em animação de Otto Guerra, jovem chamado de filho da puta pela cidade sai em busca do pai e do mar
+
+### Rodada 3 (sem atribuir só ao Otto: direção é coletiva)
+Com o festival:
+1. Bordel, estrada e mar: animação brasileira leva ao Aruanda a jornada de um jovem em busca do pai
+2. Premiada em Zagreb, animação sobre um filho de bordel em busca do pai disputa a competitiva nacional do Aruanda
+3. De Annecy ao Aruanda: animação acompanha um jovem do interior em busca do pai e do mar
+4. Com Matheus Nachtergaele na voz de um cachorro, animação sobre um jovem em busca do pai chega ao Fest Aruanda
+5. Animação de quatro diretores leva ao Aruanda a busca de um filho de bordel pelo pai
+
+Sem o festival:
+6. Filho da dona de um bordel parte em busca do pai e do mar em animação brasileira
+7. Xingado pela cidade, filho da dona de um bordel cai na estrada atrás do pai
+8. Com Matheus Nachtergaele na voz do cachorro Bacalhau, animação vira road movie em busca do pai
+9. Animação brasileira premiada em Zagreb acompanha jovem que deixa a cidade natal atrás do pai e do mar
+10. Quatro diretores, um road movie: animação brasileira acompanha filho de bordel em busca do pai

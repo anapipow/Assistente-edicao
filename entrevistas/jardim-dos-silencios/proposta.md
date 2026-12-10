@@ -61,3 +61,13 @@ Sugestão de ordem no carrossel: 1 → 2 → 4 → 3 → 5 → 9 (ou 8).
 6. Com Fabrício Boliveira e Helena Ignez, primeiro longa de ficção de Henrique Dantas leva a ditadura ao Fest Aruanda
 7. Fabrício Boliveira e Helena Ignez vivem neto e avó em filme baiano sobre exílio e ditadura no Fest Aruanda
 8. Com Fabrício Boliveira e Helena Ignez, filme baiano sobre segredos de família e ditadura disputa a competitiva nordestina do Aruanda
+
+### Sem o festival na manchete
+1. Com Fabrício Boliveira e Helena Ignez, filme baiano acompanha um filho do exílio que volta à Bahia
+2. Com Fabrício Boliveira e Helena Ignez, filme baiano fala de ditadura, exílio e ancestralidade
+3. Com Fabrício Boliveira e Helena Ignez, filme baiano narra a volta de um exilado da ditadura às raízes
+4. Com Fabrício Boliveira e Helena Ignez, Henrique Dantas estreia na ficção com filme sobre exílio e terreiro
+5. Fabrício Boliveira e Helena Ignez vivem neto e avó em filme baiano sobre exílio e ditadura
+6. Com Fabrício Boliveira e Helena Ignez, filme baiano revela segredos de uma família marcada pela ditadura
+7. Com Fabrício Boliveira e Helena Ignez, filme baiano leva um médico exilado de volta a Ilhéus
+8. Com Fabrício Boliveira e Helena Ignez, filme baiano aposta no tempo lento para falar de ditadura e ancestralidade

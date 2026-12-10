@@ -58,3 +58,18 @@ Sem o festival:
 6. Otto Guerra leva para a animação adulta a história de um jovem do sertão em busca do pai e do mar
 7. Depois de Annecy e Zagreb, animação de Otto Guerra conta a jornada de um filho de bordel pelo sertão
 8. Animação de Otto Guerra transforma o xingamento em road movie sobre um jovem em busca do pai
+
+### Rodada 2 (chapéu: O Filho da Puta · sem "adulta")
+Com o festival:
+1. Com Matheus Nachtergaele na voz de um cachorro, animação de Otto Guerra sobre a busca de um jovem pelo pai disputa o Fest Aruanda
+2. Bordel, estrada e mar: animação de Otto Guerra leva ao Aruanda a jornada de um jovem em busca do pai
+3. Premiada em Zagreb, animação de Otto Guerra sobre um filho de bordel disputa a competitiva nacional do Aruanda
+4. Otto Guerra leva ao Fest Aruanda animação sobre um jovem que deixa o bordel da mãe para procurar o pai
+5. De Annecy ao Aruanda: animação de Otto Guerra acompanha um jovem do interior em busca do pai e do mar
+
+Sem o festival:
+6. Filho da dona de um bordel parte em busca do pai e do mar na nova animação de Otto Guerra
+7. Com Matheus Nachtergaele na voz do cachorro Bacalhau, animação de Otto Guerra vira road movie em busca do pai
+8. Otto Guerra divide a direção com Érica Maradona, Tania Anaya e Sávio Leite em animação sobre um jovem em busca do pai
+9. Xingado pela cidade, filho da dona de um bordel cai na estrada atrás do pai na animação de Otto Guerra
+10. Em animação de Otto Guerra, jovem chamado de filho da puta pela cidade sai em busca do pai e do mar

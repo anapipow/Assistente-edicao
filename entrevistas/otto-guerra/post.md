@@ -19,3 +19,9 @@ Com mais de 40 anos de carreira, Otto lembra que sempre fez filmes "para mim mes
 - Da pesquisa: codireção, enredo (Ismael, bordel, busca do pai e do mar), Academia de Hollywood (2020), "mais de 40 anos de carreira".
 - Se o título do filme pode ir por extenso no post (política da página).
 - @: Otto Guerra, Érica Maradona, Tania Anaya, Sávio Leite, Otto Desenhos Animados, Fest Aruanda.
+
+## Textinho: as vozes (pesquisa na web — não está na entrevista)
+No elenco de vozes, Gabriel Martins dá voz a Ismael, o protagonista. Cineasta mineiro, ele é diretor de *Marte Um*. Matheus Nachtergaele interpreta Bacalhau, um vira-lata de três pernas que acompanha Ismael na viagem atrás do pai. O ator define o personagem como "uma espécie de grilo falante politicamente incorreto". É a terceira parceria de Matheus com Otto Guerra, depois de *Rocky & Hudson – Os Caubóis Gays* e *A Cidade dos Piratas*.
+
+Confirmar: Gabriel Martins = diretor de *Marte Um* (uma fonte); "terceira parceria" (Omelete/Imirante).
+Fontes: Omelete/Imirante (09/10/2026); Papo de Cinema; AdoroCinema.

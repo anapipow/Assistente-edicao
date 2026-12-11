@@ -37,3 +37,19 @@ Duas décadas depois, ele vê a produção local em plena expansão, com 12 a 15
 - Opção B: "nova primavera" vem da entrevista.
 - Opção D: a data (2001) e a história do Vladimir vêm da entrevista.
 - @: Lúcio Vilar, Fest Aruanda (@festaruanda), UFPB.
+
+## Mais opções na linha B (foco no cinema paraibano)
+**B1**
+Criado em 2005 na Universidade Federal da Paraíba, o Fest Aruanda surgiu para dar ao estado, berço de uma forte tradição documental, um espaço próprio de exibição. O nome homenageia *Aruanda* (1960), de Linduarte Noronha. Hoje é uma das principais vitrines do cinema paraibano, que vive uma fase de crescimento.
+
+**B2**
+A Paraíba tinha uma escola de documentaristas, mas não tinha um festival. O Fest Aruanda nasceu em 2005, na UFPB, para preencher essa lacuna, e leva o nome do clássico de Linduarte Noronha. Duas décadas depois, é a vitrine de uma produção local que não para de crescer.
+
+**B3**
+Batizado em homenagem ao documentário *Aruanda* (1960), de Linduarte Noronha, o Fest Aruanda foi criado em 2005 na UFPB e se tornou referência para o cinema paraibano. Ao longo de 21 edições, acompanhou a transformação da produção local, que hoje vive o que seu fundador, Lúcio Vilar, chama de nova primavera.
+
+**B4 (curta)**
+Nascido em 2005 na UFPB e batizado com o nome do clássico de Linduarte Noronha, o Fest Aruanda é hoje uma das principais vitrines do cinema paraibano, uma produção de forte tradição documental que vive um novo momento de expansão.
+
+**B5**
+Do documentário que lhe dá nome, *Aruanda*, de Linduarte Noronha, à nova geração de longas de ficção, o Fest Aruanda acompanha a história do cinema paraibano desde 2005. Criado na UFPB, o festival se consolidou como vitrine da produção local e chega à 21ª edição em plena expansão do setor.

@@ -8,7 +8,7 @@ Otto credita à parceira Érica uma virada na própria obra e na própria vida: 
 
 Membro da Academia de Hollywood, ele vê o filme como parte de um grande momento da animação nacional: "A gente está realmente assombrando o universo da animação mundial."
 
-Com mais de 40 anos de carreira, Otto lembra que sempre fez filmes "para mim mesmo, para debochar de mim mesmo", e conta como, sem dinheiro, apagou a luz do estúdio e jogou o pagamento da equipe para o alto: "É uma forma democrática de distribuir o dinheiro."
+Com mais de 40 anos de carreira, Otto lembra que sempre fez filmes "para mim mesmo", para "debochar de mim mesmo", e conta como, sem dinheiro, apagou a luz do estúdio e jogou o pagamento da equipe para o alto: "É uma forma democrática de distribuir o dinheiro."
 
 ▶️ Arrasta pro lado e assiste aos trechos da entrevista.
 📍 21º Fest Aruanda — João Pessoa (PB)

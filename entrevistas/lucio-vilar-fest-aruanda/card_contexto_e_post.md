@@ -18,11 +18,13 @@ Em 2001, o cineasta Vladimir Carvalho reclamava que a Paraíba, terra de uma esc
 Em sua 21ª edição, de 2 a 10 de dezembro, o Fest Aruanda ocupa João Pessoa com mostras competitivas de curtas e longas, sessões ao ar livre na praia de Tambaú e mais de R$ 110 mil em prêmios. Criado em 2005 na UFPB, o festival é patrimônio imaterial da Paraíba desde 2026.
 
 ## Texto do post
-No 21º Fest Aruanda, a Cine Ninja conversou com **Lúcio Vilar**, professor da UFPB, fundador e diretor do festival desde 2005. Ele contou como uma pequena mostra universitária virou a principal vitrine do cinema paraibano. 🎬
+No 21º Fest Aruanda, a Cine Ninja conversou com **Lúcio Vilar**, professor da UFPB e fundador do festival, que coordena desde 2005. Ele contou como uma mostra universitária se transformou em uma das principais vitrines do cinema paraibano. 🎬
 
-A ideia nasceu de uma queixa do cineasta Vladimir Carvalho, em 2001: a Paraíba tinha "uma escola documentarista" e não tinha um festival. Daí veio o nome Aruanda, homenagem ao filme de Linduarte Noronha. "Até onde me consta, é o único festival que tem nome de filme", diz Lúcio.
+A ideia nasceu de uma queixa do cineasta Vladimir Carvalho, em 2001: a Paraíba tinha "uma escola documentarista" e não tinha um festival. Daí veio o nome Aruanda, homenagem ao documentário de Linduarte Noronha. "Até onde me consta, é o único festival que tem nome de filme", diz Lúcio.
 
-Duas décadas depois, ele vê a produção local em plena expansão, com 12 a 15 longas paraibanos previstos para 2027. "A gente está vivendo uma novíssima primavera do cinema paraibano." E avisa: "Anotem, esses filmes vão fazer muito barulho."
+Para ele, esse "DNA documentarista paraibano" não é só dos cineastas, "mas também do público". E a produção local não para de crescer: são de 12 a 15 longas paraibanos previstos para 2027. "A gente está vivendo uma novíssima primavera do cinema paraibano."
+
+E deixa o recado: "Anotem, esses filmes vão fazer muito barulho."
 
 ▶️ Arrasta pro lado e assiste aos trechos da entrevista.
 📍 21º Fest Aruanda — João Pessoa (PB)

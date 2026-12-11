@@ -25,3 +25,6 @@ No elenco de vozes, Gabriel Martins dá voz a Ismael, o protagonista. Cineasta m
 
 Confirmar: Gabriel Martins = diretor de *Marte Um* (uma fonte); "terceira parceria" (Omelete/Imirante).
 Fontes: Omelete/Imirante (09/10/2026); Papo de Cinema; AdoroCinema.
+
+### Versão curta
+Nas vozes, Gabriel Martins vive Ismael, e Matheus Nachtergaele faz Bacalhau, o vira-lata de três pernas que acompanha o jovem na estrada.

@@ -28,3 +28,6 @@ Fontes: Omelete/Imirante (09/10/2026); Papo de Cinema; AdoroCinema.
 
 ### Versão curta
 Nas vozes, Gabriel Martins vive Ismael, e Matheus Nachtergaele faz Bacalhau, o vira-lata de três pernas que acompanha o jovem na estrada.
+
+### Versão média
+Nas vozes, Gabriel Martins vive Ismael, e Matheus Nachtergaele faz Bacalhau, o vira-lata de três pernas que acompanha o jovem na estrada, descrito pelo ator como "uma espécie de grilo falante politicamente incorreto". É a terceira parceria de Matheus com Otto, depois de *Rocky & Hudson* e *A Cidade dos Piratas*.

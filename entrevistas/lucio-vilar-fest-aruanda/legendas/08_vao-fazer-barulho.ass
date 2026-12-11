@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.45,D,,0,0,0,,Então a gente está vivendo uma
+Dialogue: 0,0:00:01.45,0:00:04.35,D,,0,0,0,,novíssima primavera do cinema
+Dialogue: 0,0:00:04.35,0:00:06.51,D,,0,0,0,,paraibano e por isso
+Dialogue: 0,0:00:06.51,0:00:08.73,D,,0,0,0,,instituímos essa mostra.
+Dialogue: 0,0:00:08.73,0:00:10.43,D,,0,0,0,,Então o Aruanda, se você parar
+Dialogue: 0,0:00:10.43,0:00:12.73,D,,0,0,0,,para olhar a linha do tempo,
+Dialogue: 0,0:00:12.73,0:00:15.25,D,,0,0,0,,você vai perceber que de 2005
+Dialogue: 0,0:00:15.25,0:00:17.19,D,,0,0,0,,para cá o festival foi
+Dialogue: 0,0:00:17.19,0:00:21.65,D,,0,0,0,,evoluindo e nessa escala
+Dialogue: 0,0:00:21.65,0:00:23.59,D,,0,0,0,,ascendente o próprio
+Dialogue: 0,0:00:23.59,0:00:25.39,D,,0,0,0,,movimento, a própria produção
+Dialogue: 0,0:00:25.39,0:00:27.29,D,,0,0,0,,audiovisual local também.
+Dialogue: 0,0:00:27.29,0:00:28.53,D,,0,0,0,,Então é muito interessante
+Dialogue: 0,0:00:28.53,0:00:29.67,D,,0,0,0,,isso, um movimento
+Dialogue: 0,0:00:29.67,0:00:33.81,D,,0,0,0,,concomitante, uma linha do
+Dialogue: 0,0:00:33.81,0:00:36.35,D,,0,0,0,,tempo assim ascendente e que a
+Dialogue: 0,0:00:36.35,0:00:37.61,D,,0,0,0,,gente chega nesse momento
+Dialogue: 0,0:00:37.61,0:00:42.75,D,,0,0,0,,desse patamar hoje de muitas
+Dialogue: 0,0:00:42.75,0:00:45.35,D,,0,0,0,,realizações, de muita qualidade.
+Dialogue: 0,0:00:45.35,0:00:48.05,D,,0,0,0,,Então eu diria que esses
+Dialogue: 0,0:00:48.05,0:00:51.09,D,,0,0,0,,filmes vão fazer barulho em 2027.
+Dialogue: 0,0:00:51.77,0:00:53.85,D,,0,0,0,,Anotem, esses filmes vão fazer
+Dialogue: 0,0:00:53.85,0:00:54.95,D,,0,0,0,,muito barulho.

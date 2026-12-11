@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.91,D,,0,0,0,,Olha, esse festival começa,
+Dialogue: 0,0:00:01.91,0:00:03.71,D,,0,0,0,,na verdade, em 2003,
+Dialogue: 0,0:00:03.71,0:00:05.23,D,,0,0,0,,numa mostra que foi feita só
+Dialogue: 0,0:00:05.23,0:00:08.13,D,,0,0,0,,para a comunidade do Centro de
+Dialogue: 0,0:00:08.13,0:00:09.59,D,,0,0,0,,Ciências Humanas, Letras e
+Dialogue: 0,0:00:09.59,0:00:11.79,D,,0,0,0,,Artes, onde eu estava lotado
+Dialogue: 0,0:00:11.79,0:00:13.89,D,,0,0,0,,como professor do curso de
+Dialogue: 0,0:00:13.89,0:00:15.27,D,,0,0,0,,Comunicação Social.
+Dialogue: 0,0:00:16.49,0:00:18.55,D,,0,0,0,,E isso foi em 2003,
+Dialogue: 0,0:00:18.55,0:00:20.13,D,,0,0,0,,era uma mostra, uma mostra
+Dialogue: 0,0:00:20.13,0:00:22.09,D,,0,0,0,,Rodrigo Rocha, que foi um
+Dialogue: 0,0:00:22.09,0:00:25.03,D,,0,0,0,,jornalista, um ex-aluno nosso,
+Dialogue: 0,0:00:25.03,0:00:27.71,D,,0,0,0,,que morreu de forma trágica,
+Dialogue: 0,0:00:27.71,0:00:29.67,D,,0,0,0,,mas que fez algumas incursões
+Dialogue: 0,0:00:29.67,0:00:31.01,D,,0,0,0,,na área do audiovisual,
+Dialogue: 0,0:00:31.01,0:00:32.17,D,,0,0,0,,fez alguns documentários,
+Dialogue: 0,0:00:32.17,0:00:34.11,D,,0,0,0,,o TCC dele foi um documentário
+Dialogue: 0,0:00:34.11,0:00:37.51,D,,0,0,0,,e tal. E no ano seguinte de
+Dialogue: 0,0:00:37.51,0:00:39.75,D,,0,0,0,,2004, tivemos greves,
+Dialogue: 0,0:00:39.75,0:00:40.85,D,,0,0,0,,uma série de problemas,
+Dialogue: 0,0:00:40.85,0:00:42.17,D,,0,0,0,,e a gente conseguiu fazer a
+Dialogue: 0,0:00:42.17,0:00:43.49,D,,0,0,0,,segunda mostra.
+Dialogue: 0,0:00:43.49,0:00:45.29,D,,0,0,0,,E voltamos em 2005,
+Dialogue: 0,0:00:45.29,0:00:48.15,D,,0,0,0,,só que em 2005 a gente parou e
+Dialogue: 0,0:00:48.15,0:00:48.87,D,,0,0,0,,pensou e disse não,
+Dialogue: 0,0:00:48.87,0:00:50.13,D,,0,0,0,,não é mostra, a gente tem que
+Dialogue: 0,0:00:50.13,0:00:52.15,D,,0,0,0,,fazer um festival,
+Dialogue: 0,0:00:52.15,0:00:53.57,D,,0,0,0,,tem que criar um festival.

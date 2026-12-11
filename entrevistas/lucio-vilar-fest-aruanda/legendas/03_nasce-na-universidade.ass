@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.11,D,,0,0,0,,E essa parceria com a
+Dialogue: 0,0:00:02.11,0:00:04.57,D,,0,0,0,,universidade, o festival nasce
+Dialogue: 0,0:00:04.57,0:00:06.91,D,,0,0,0,,na universidade, e até hoje
+Dialogue: 0,0:00:06.91,0:00:08.53,D,,0,0,0,,ele continua linkado,
+Dialogue: 0,0:00:08.53,0:00:09.81,D,,0,0,0,,continua chancelado pela
+Dialogue: 0,0:00:09.81,0:00:12.53,D,,0,0,0,,universidade, embora o
+Dialogue: 0,0:00:12.53,0:00:13.53,D,,0,0,0,,festival tenha outros
+Dialogue: 0,0:00:13.53,0:00:15.45,D,,0,0,0,,parceiros importantes,
+Dialogue: 0,0:00:16.37,0:00:19.21,D,,0,0,0,,a Lei Rouanet, o próprio
+Dialogue: 0,0:00:19.21,0:00:20.61,D,,0,0,0,,governo do estado que esse ano
+Dialogue: 0,0:00:20.61,0:00:22.37,D,,0,0,0,,é patrocinador master,
+Dialogue: 0,0:00:23.89,0:00:26.03,D,,0,0,0,,mas essa aliança com a
+Dialogue: 0,0:00:26.03,0:00:26.91,D,,0,0,0,,universidade é muito
+Dialogue: 0,0:00:26.91,0:00:28.39,D,,0,0,0,,importante pra gente,
+Dialogue: 0,0:00:28.39,0:00:30.33,D,,0,0,0,,é um selo de qualidade,
+Dialogue: 0,0:00:31.11,0:00:32.75,D,,0,0,0,,e a Universidade Federal da
+Dialogue: 0,0:00:32.75,0:00:33.81,D,,0,0,0,,Paraíba tem uma história de
+Dialogue: 0,0:00:33.81,0:00:35.01,D,,0,0,0,,parceria com o cinema
+Dialogue: 0,0:00:35.01,0:00:37.49,D,,0,0,0,,paraibano, desde quando ela
+Dialogue: 0,0:00:37.49,0:00:40.23,D,,0,0,0,,foi fundada, na década de 50,
+Dialogue: 0,0:00:40.23,0:00:41.79,D,,0,0,0,,apoiou os primeiros
+Dialogue: 0,0:00:41.79,0:00:44.93,D,,0,0,0,,cineclubes, criou um primeiro
+Dialogue: 0,0:00:44.93,0:00:46.53,D,,0,0,0,,núcleo de documentação,
+Dialogue: 0,0:00:47.37,0:00:49.07,D,,0,0,0,,enfim, tem uma série de ações
+Dialogue: 0,0:00:49.07,0:00:50.85,D,,0,0,0,,ao longo da história,
+Dialogue: 0,0:00:50.85,0:00:52.27,D,,0,0,0,,que a Universidade Federal da
+Dialogue: 0,0:00:52.27,0:00:53.63,D,,0,0,0,,Paraíba foi sempre muito
+Dialogue: 0,0:00:53.63,0:00:55.31,D,,0,0,0,,presente, abrigou os
+Dialogue: 0,0:00:55.31,0:00:58.39,D,,0,0,0,,movimentos e os cineastas.

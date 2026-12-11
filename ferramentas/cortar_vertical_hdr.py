@@ -1,14 +1,16 @@
 import json,subprocess,sys,re
 # Cortes 3:4 de vídeo vertical HDR (iPhone): tonemap SDR, crop 1080x1440 y=60, legenda .ass. Ajustar S, fix, cuts, OV (bordas) e JUMP (tirar trecho: início, fim, quadro congelado).
-S="/tmp/claude-0/s/091940751065/scratchpad/otto/"
+S="/tmp/claude-0/s/091940751065/scratchpad/e3/"
 W=json.load(open(S+"words.json"))
-fix={"Erica":"Érica","Erika":"Érica","o travessio,":"o Travessia,","o travessia":"o Travessia","quando eu tinha":"quando ~ tinha","pro paixão.":"por paixão.","pro paixão,":"por paixão,",
-"um filho da puta esse filme,":"O_Filho_da_Puta, ~ ~ ~ esse filme,","o Roque Hudson,":"o Rocky_&_Hudson, ~","fosse ir para Alen, tu":"fosse... ~ ~ ~ Tu","fazeram?":"fazer?","uma essa época":"~ essa época"}
-cuts=[("01_erica-e-travessia",43.0,98.08),("02_homem-de-merda",98.08,140.72),("03_animacao-brasileira",159.6,203.4),
-("04_filmes-pra-mim-mesmo",283.74,338.46),("05_pagando-com-cerveja",361.22,408.24),("06_dinheiro-pro-alto",409.22,451.24)]
+for k,w in enumerate(W):
+  if w[0]=="Olha," and abs(w[1]-351.73)<0.05: W[k]=["Olha,",368.6,369.2]
+fix={"Lindoarte":"Linduarte","Cavalho,":"Carvalho,","toda a bíblia":"toda ~ biboca","Alfredo":"Manfredo","aruando,":"Aruanda,","aruanda,":"Aruanda,","amostra.":"mostra.","cineclubs,":"cineclubes,"}
+cuts=[("01_como-comecou",50.14,103.26),("02_vladimir-e-o-nome",103.80,156.22),("03_nasce-na-universidade",158.70,216.64),
+("04_aruanda-praia",225.06,271.62),("05_terra-do-documentario",287.60,346.42),("06_vitrine-do-cinema-paraibano",368.6,418.54),
+("07_primavera-do-cinema-paraibano",419.56,474.92),("08_vao-fazer-barulho",475.40,529.90)]
 only=sys.argv[1:]
-JUMP={'01':(45.35,47.35,44.3)}
-OV={'01':(43.19,98.35),'02':(98.30,141.12)}
+JUMP={}
+OV={}
 def ts(t): t=max(t,0); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 HDR="""[Script Info]
 ScriptType: v4.00+
@@ -41,6 +43,10 @@ for name,a,b in cuts:
   toks=txt.split(" "); assert len(toks)==len(ws),(name,len(toks),len(ws))
   for w,t in zip(ws,toks): w[0]=fix.get(t,t)
   ws=[w for w in ws if w[0]!='~']
+  k=1
+  while k<len(ws):
+    if ws[k][0].startswith('-') and len(ws[k][0])>1: ws[k-1][0]+=ws[k][0]; ws[k-1][2]=ws[k][2]; ws.pop(k)
+    else: k+=1
   for w in ws: w[0]=w[0].replace('_',' ')
   cap=True
   for w in ws:

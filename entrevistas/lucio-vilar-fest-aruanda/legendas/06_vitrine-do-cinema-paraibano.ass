@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.11,D,,0,0,0,,Olha, esse festival,
+Dialogue: 0,0:00:02.11,0:00:05.09,D,,0,0,0,,quando o Vladimir reclamava e
+Dialogue: 0,0:00:05.09,0:00:07.07,D,,0,0,0,,a gente materializou esse
+Dialogue: 0,0:00:07.07,0:00:10.25,D,,0,0,0,,sonho dele, ele passou a se
+Dialogue: 0,0:00:10.25,0:00:15.27,D,,0,0,0,,prestar, a servir como uma
+Dialogue: 0,0:00:15.27,0:00:16.71,D,,0,0,0,,plataforma, como uma vitrine
+Dialogue: 0,0:00:16.71,0:00:17.85,D,,0,0,0,,do cinema paraibano,
+Dialogue: 0,0:00:17.85,0:00:19.29,D,,0,0,0,,então as pessoas aos poucos
+Dialogue: 0,0:00:19.29,0:00:21.49,D,,0,0,0,,começaram... A cada ano os
+Dialogue: 0,0:00:21.49,0:00:22.85,D,,0,0,0,,diretores guardavam o filme
+Dialogue: 0,0:00:22.85,0:00:24.57,D,,0,0,0,,para o Aruanda, os
+Dialogue: 0,0:00:24.57,0:00:26.13,D,,0,0,0,,curta-metragistas,
+Dialogue: 0,0:00:26.13,0:00:27.97,D,,0,0,0,,notadamente, quando o festival
+Dialogue: 0,0:00:27.97,0:00:29.47,D,,0,0,0,,foi criado, a gente não tinha
+Dialogue: 0,0:00:29.47,0:00:32.11,D,,0,0,0,,essa quantidade de longas,
+Dialogue: 0,0:00:32.11,0:00:33.25,D,,0,0,0,,não tinha essa constância,
+Dialogue: 0,0:00:33.25,0:00:35.87,D,,0,0,0,,isso é algo muito recente,
+Dialogue: 0,0:00:35.87,0:00:39.35,D,,0,0,0,,de 2010, 2018 para cá.
+Dialogue: 0,0:00:39.35,0:00:41.47,D,,0,0,0,,E por falar em 2018,
+Dialogue: 0,0:00:41.47,0:00:44.11,D,,0,0,0,,nesse ano, 2018, nós tivemos
+Dialogue: 0,0:00:44.11,0:00:46.21,D,,0,0,0,,seis longas metragens que
+Dialogue: 0,0:00:46.21,0:00:47.93,D,,0,0,0,,foram finalizadas naquele ano
+Dialogue: 0,0:00:47.93,0:00:50.39,D,,0,0,0,,e muitos na área da ficção.

@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.67,D,,0,0,0,,E Vladimir Carvalho,
+Dialogue: 0,0:00:01.67,0:00:02.85,D,,0,0,0,,diga-se de passagem,
+Dialogue: 0,0:00:02.85,0:00:04.19,D,,0,0,0,,já tinha dado uma entrevista,
+Dialogue: 0,0:00:04.19,0:00:05.95,D,,0,0,0,,porque como eu sou jornalista,
+Dialogue: 0,0:00:05.95,0:00:07.03,D,,0,0,0,,eu ia para os festivais,
+Dialogue: 0,0:00:07.03,0:00:08.49,D,,0,0,0,,e em Brasília ele me deu uma
+Dialogue: 0,0:00:08.49,0:00:09.97,D,,0,0,0,,entrevista, me concedeu uma
+Dialogue: 0,0:00:09.97,0:00:11.55,D,,0,0,0,,entrevista, e ele se mostrou
+Dialogue: 0,0:00:11.55,0:00:13.37,D,,0,0,0,,muito indignado, isso foi em
+Dialogue: 0,0:00:13.37,0:00:17.37,D,,0,0,0,,2001, porque ele dizia assim,
+Dialogue: 0,0:00:17.37,0:00:19.01,D,,0,0,0,,abre aspas, toda biboca desse
+Dialogue: 0,0:00:19.01,0:00:20.81,D,,0,0,0,,país tem um festival,
+Dialogue: 0,0:00:20.81,0:00:22.63,D,,0,0,0,,menos a Paraíba, e eu fico
+Dialogue: 0,0:00:22.63,0:00:24.87,D,,0,0,0,,indignado porque a Paraíba tem
+Dialogue: 0,0:00:24.87,0:00:26.43,D,,0,0,0,,uma escola documentarista,
+Dialogue: 0,0:00:26.43,0:00:27.99,D,,0,0,0,,Paraíba tem Linduarte Noronha,
+Dialogue: 0,0:00:27.99,0:00:29.41,D,,0,0,0,,Paraíba isso e aquilo,
+Dialogue: 0,0:00:29.41,0:00:31.45,D,,0,0,0,,e não tem um festival.
+Dialogue: 0,0:00:31.45,0:00:32.87,D,,0,0,0,,Aquilo ficou na minha cabeça,
+Dialogue: 0,0:00:32.87,0:00:36.61,D,,0,0,0,,e em 2005 isso voltou à tona,
+Dialogue: 0,0:00:36.61,0:00:37.91,D,,0,0,0,,e aí decidimos que teria que
+Dialogue: 0,0:00:37.91,0:00:39.77,D,,0,0,0,,ser um festival, e aí veio o
+Dialogue: 0,0:00:39.77,0:00:41.67,D,,0,0,0,,nome de Aruanda, Aruanda,
+Dialogue: 0,0:00:42.59,0:00:44.85,D,,0,0,0,,até hoje, até onde me consta,
+Dialogue: 0,0:00:44.85,0:00:46.31,D,,0,0,0,,o único festival que tem nome
+Dialogue: 0,0:00:46.31,0:00:48.25,D,,0,0,0,,de filme é uma
+Dialogue: 0,0:00:48.25,0:00:50.01,D,,0,0,0,,particularidade, pelo menos eu
+Dialogue: 0,0:00:50.01,0:00:51.13,D,,0,0,0,,acho que na América Latina,
+Dialogue: 0,0:00:51.13,0:00:52.87,D,,0,0,0,,não sei, no resto do mundo.

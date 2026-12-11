@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.01,D,,0,0,0,,Então próximo ano a gente já
+Dialogue: 0,0:00:02.01,0:00:02.91,D,,0,0,0,,está começando a pensar,
+Dialogue: 0,0:00:02.91,0:00:04.17,D,,0,0,0,,não podemos falar ainda nas
+Dialogue: 0,0:00:04.17,0:00:07.27,D,,0,0,0,,atrações e nos filmes,
+Dialogue: 0,0:00:07.27,0:00:08.37,D,,0,0,0,,porque os filmes estão sempre
+Dialogue: 0,0:00:08.37,0:00:11.95,D,,0,0,0,,casados, os shows com os
+Dialogue: 0,0:00:11.95,0:00:13.19,D,,0,0,0,,filmes, sempre um
+Dialogue: 0,0:00:13.19,0:00:14.51,D,,0,0,0,,documentário, porque a gente
+Dialogue: 0,0:00:14.51,0:00:17.57,D,,0,0,0,,está na terra do documentário,
+Dialogue: 0,0:00:17.57,0:00:19.07,D,,0,0,0,,terra de Linduarte Noronha,
+Dialogue: 0,0:00:19.07,0:00:20.27,D,,0,0,0,,de Vladimir Carvalho,
+Dialogue: 0,0:00:20.81,0:00:22.55,D,,0,0,0,,de Manfredo Caldas,
+Dialogue: 0,0:00:22.55,0:00:24.65,D,,0,0,0,,então o documentário é...
+Dialogue: 0,0:00:24.65,0:00:25.99,D,,0,0,0,,E uma coisa bacana,
+Dialogue: 0,0:00:25.99,0:00:27.15,D,,0,0,0,,muita gente veio me falar,
+Dialogue: 0,0:00:27.15,0:00:29.05,D,,0,0,0,,esse ano as pessoas que vieram
+Dialogue: 0,0:00:29.05,0:00:32.07,D,,0,0,0,,a primeira vez de São Paulo,
+Dialogue: 0,0:00:32.07,0:00:33.67,D,,0,0,0,,o pessoal do Sesc TV,
+Dialogue: 0,0:00:34.23,0:00:36.91,D,,0,0,0,,impressionados com a
+Dialogue: 0,0:00:36.91,0:00:39.29,D,,0,0,0,,receptividade do público e a
+Dialogue: 0,0:00:39.29,0:00:40.91,D,,0,0,0,,atenção do público aos
+Dialogue: 0,0:00:40.91,0:00:43.03,D,,0,0,0,,documentários, então isso
+Dialogue: 0,0:00:43.03,0:00:47.15,D,,0,0,0,,chamou muita atenção e acho
+Dialogue: 0,0:00:47.15,0:00:49.11,D,,0,0,0,,que isso mostra um pouco desse
+Dialogue: 0,0:00:49.11,0:00:51.41,D,,0,0,0,,DNA documentarista paraibano,
+Dialogue: 0,0:00:51.41,0:00:53.47,D,,0,0,0,,que não é só dos cineastas,
+Dialogue: 0,0:00:53.47,0:00:55.91,D,,0,0,0,,mas também do público que se
+Dialogue: 0,0:00:55.91,0:00:57.21,D,,0,0,0,,acostumou a ver os filmes
+Dialogue: 0,0:00:57.21,0:00:59.09,D,,0,0,0,,paraibanos a partir desse gênero.

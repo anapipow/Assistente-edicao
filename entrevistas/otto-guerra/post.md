@@ -23,6 +23,31 @@ Com mais de 40 anos de carreira, Otto lembra que sempre fez filmes "para mim mes
 - Vozes (pesquisa): Gabriel Martins (Ismael), Matheus Nachtergaele (Bacalhau), "terceira parceria" e a fala do ator vêm de Omelete/Imirante.
 - @: Matheus Nachtergaele, Gabriel Martins, Otto Guerra, Érica Maradona, Tania Anaya, Sávio Leite, Otto Desenhos Animados, Fest Aruanda.
 
+# Texto do post — Otto Guerra · O Filho da Puta (versão com os diretores)
+
+No 21º Fest Aruanda, a Cine Ninja conversou com **Otto Guerra**, um dos diretores de *O Filho da Puta*, longa de animação que disputa a Mostra Competitiva Nacional. O filme acompanha Ismael, filho da dona de um bordel, que deixa a cidade natal em busca do pai e do mar. 🎬
+
+A direção é coletiva. Otto, veterano da animação gaúcha, com mais de 40 anos de carreira e filmes como *Wood & Stock* e *Até que a Sbórnia nos Separe*, divide o longa com a roteirista e diretora Érica Maradona, sua parceira na série *Rocky & Hudson: Os Caubóis Gays*, e com os mineiros Tânia Anaya, animadora e diretora de *Nimuendajú*, e Sávio Leite, diretor de curtas, professor de animação e cofundador do festival Múmia, em Belo Horizonte.
+
+Nas vozes, Gabriel Martins vive Ismael, e Matheus Nachtergaele faz Bacalhau, o vira-lata de três pernas que acompanha o jovem na estrada, descrito pelo ator como "uma espécie de grilo falante politicamente incorreto".
+
+Otto credita a Érica uma virada na própria obra e na própria vida: "A gente é criado de um jeito muito estúpido, machista." E admite: "Não vou ter tempo de desaprender tudo que eu aprendi."
+
+Para ele, o filme chega num grande momento da animação nacional: "A gente está realmente assombrando o universo da animação mundial."
+
+▶️ Arrasta pro lado e assiste aos trechos da entrevista.
+📍 21º Fest Aruanda — João Pessoa (PB)
+🎥 Cobertura: Cine Ninja
+
+#CineNinja #FestAruanda #OttoGuerra #AnimacaoBrasileira #CinemaDeAnimacao #CinemaBrasileiro #MatheusNachtergaele #MidiaNinja
+
+## Confirmar (versão com os diretores)
+- Tudo do 2º parágrafo é pesquisa: filmografia do Otto (*Wood & Stock*, *Sbórnia*), Érica na série *Rocky & Hudson* (IMDb), Tânia Anaya (*Nimuendajú*, mineira), Sávio Leite (curtas, professor, cofundador do Múmia).
+- Grafia: Tânia ou Tania Anaya; Érica ou Erica Maradona (fontes variam).
+- "Deixa a cidade natal" (Mumia/Papo de Cinema).
+- @ dos quatro diretores, Matheus Nachtergaele, Gabriel Martins, Fest Aruanda.
+
+
 ## Textinho: as vozes (pesquisa na web — não está na entrevista)
 No elenco de vozes, Gabriel Martins dá voz a Ismael, o protagonista. Cineasta mineiro, ele é diretor de *Marte Um*. Matheus Nachtergaele interpreta Bacalhau, um vira-lata de três pernas que acompanha Ismael na viagem atrás do pai. O ator define o personagem como "uma espécie de grilo falante politicamente incorreto". É a terceira parceria de Matheus com Otto Guerra, depois de *Rocky & Hudson – Os Caubóis Gays* e *A Cidade dos Piratas*.
 

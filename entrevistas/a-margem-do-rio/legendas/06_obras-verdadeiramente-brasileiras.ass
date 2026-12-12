@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.55,D,,0,0,0,,E aí eu acho que é isso,
+Dialogue: 0,0:00:02.55,0:00:04.01,D,,0,0,0,,a gente está num momento que é
+Dialogue: 0,0:00:04.01,0:00:05.63,D,,0,0,0,,muito importante e é crucial
+Dialogue: 0,0:00:05.63,0:00:08.27,D,,0,0,0,,para o cinema brasileiro e que
+Dialogue: 0,0:00:08.27,0:00:09.27,D,,0,0,0,,a gente tem que olhar para o
+Dialogue: 0,0:00:09.27,0:00:10.73,D,,0,0,0,,futuro, para olhar para os
+Dialogue: 0,0:00:10.73,0:00:12.83,D,,0,0,0,,próximos anos, para que a
+Dialogue: 0,0:00:12.83,0:00:15.45,D,,0,0,0,,gente consiga de fato ter uma
+Dialogue: 0,0:00:15.45,0:00:18.27,D,,0,0,0,,presença e ter uma produção
+Dialogue: 0,0:00:18.27,0:00:19.92,D,,0,0,0,,constante de filmes brasileiros.
+Dialogue: 0,0:00:20.45,0:00:22.89,D,,0,0,0,,E que sejam obras realmente,
+Dialogue: 0,0:00:22.89,0:00:24.41,D,,0,0,0,,verdadeiramente brasileiras.
+Dialogue: 0,0:00:24.41,0:00:26.71,D,,0,0,0,,Porque a gente sabe que
+Dialogue: 0,0:00:26.71,0:00:28.19,D,,0,0,0,,algumas produções feitas aqui
+Dialogue: 0,0:00:28.19,0:00:29.71,D,,0,0,0,,no Brasil com a equipe
+Dialogue: 0,0:00:29.71,0:00:31.33,D,,0,0,0,,brasileira terminam não sendo
+Dialogue: 0,0:00:31.33,0:00:33.15,D,,0,0,0,,consideradas brasileiras.
+Dialogue: 0,0:00:33.15,0:00:37.23,D,,0,0,0,,São produções estrangeiras por
+Dialogue: 0,0:00:37.23,0:00:39.75,D,,0,0,0,,conta de quem detém os
+Dialogue: 0,0:00:39.75,0:00:41.41,D,,0,0,0,,direitos em cima dessa obra.
+Dialogue: 0,0:00:42.37,0:00:43.77,D,,0,0,0,,E eu acho que tudo isso faz
+Dialogue: 0,0:00:43.77,0:00:45.11,D,,0,0,0,,parte de uma discussão que
+Dialogue: 0,0:00:45.11,0:00:46.79,D,,0,0,0,,precisa continuar acontecendo,
+Dialogue: 0,0:00:46.79,0:00:47.87,D,,0,0,0,,ela não pode ser deixada de
+Dialogue: 0,0:00:47.87,0:00:49.79,D,,0,0,0,,lado, ela precisa continuar
+Dialogue: 0,0:00:49.79,0:00:52.05,D,,0,0,0,,sendo pautada e sendo discutida.

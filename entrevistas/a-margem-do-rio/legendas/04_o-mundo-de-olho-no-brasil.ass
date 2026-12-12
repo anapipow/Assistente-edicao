@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.33,D,,0,0,0,,E o segundo aspecto é que eu
+Dialogue: 0,0:00:01.33,0:00:02.81,D,,0,0,0,,acho que o mundo inteiro está
+Dialogue: 0,0:00:02.81,0:00:04.55,D,,0,0,0,,muito de olho no Brasil.
+Dialogue: 0,0:00:05.09,0:00:06.71,D,,0,0,0,,E isso não é de agora,
+Dialogue: 0,0:00:06.71,0:00:08.93,D,,0,0,0,,né? Eu acho que os últimos
+Dialogue: 0,0:00:08.93,0:00:10.03,D,,0,0,0,,dois filmes, O Agente Secreto
+Dialogue: 0,0:00:10.03,0:00:10.99,D,,0,0,0,,e Ainda Estou Aqui,
+Dialogue: 0,0:00:10.99,0:00:13.99,D,,0,0,0,,que estiveram no Oscar e
+Dialogue: 0,0:00:13.99,0:00:15.05,D,,0,0,0,,ganharam muitos prêmios e
+Dialogue: 0,0:00:15.05,0:00:16.13,D,,0,0,0,,projetaram o cinema brasileiro
+Dialogue: 0,0:00:16.13,0:00:17.17,D,,0,0,0,,ainda mais do que ele já vinha
+Dialogue: 0,0:00:17.17,0:00:18.75,D,,0,0,0,,sendo projetado, eu acho que
+Dialogue: 0,0:00:18.75,0:00:20.15,D,,0,0,0,,isso faz, isso cria um
+Dialogue: 0,0:00:20.15,0:00:21.89,D,,0,0,0,,interesse natural por cinema
+Dialogue: 0,0:00:21.89,0:00:23.23,D,,0,0,0,,brasileiro. E eu acho que a
+Dialogue: 0,0:00:23.23,0:00:25.13,D,,0,0,0,,gente surfa nessa onda com um
+Dialogue: 0,0:00:25.13,0:00:26.63,D,,0,0,0,,filme que estreia num festival
+Dialogue: 0,0:00:26.63,0:00:27.89,D,,0,0,0,,de prestígio como Locarno,
+Dialogue: 0,0:00:27.89,0:00:28.37,D,,0,0,0,,ganha um prêmio
+Dialogue: 0,0:00:28.37,0:00:29.61,D,,0,0,0,,importantíssimo como prêmio do
+Dialogue: 0,0:00:29.61,0:00:31.31,D,,0,0,0,,Júri e continua essa carreira
+Dialogue: 0,0:00:31.31,0:00:32.27,D,,0,0,0,,por festivais ao redor do
+Dialogue: 0,0:00:32.27,0:00:32.93,D,,0,0,0,,mundo e no Brasil.
+Dialogue: 0,0:00:32.93,0:00:34.35,D,,0,0,0,,Então, as pessoas estão de
+Dialogue: 0,0:00:34.35,0:00:35.59,D,,0,0,0,,olho no Brasil, as pessoas
+Dialogue: 0,0:00:35.59,0:00:36.77,D,,0,0,0,,estão interessadas com o que o
+Dialogue: 0,0:00:36.77,0:00:39.11,D,,0,0,0,,Brasil tem a falar para o mundo.
+Dialogue: 0,0:00:39.11,0:00:40.29,D,,0,0,0,,E esse filme ele emite uma
+Dialogue: 0,0:00:40.29,0:00:41.31,D,,0,0,0,,mensagem para o mundo,
+Dialogue: 0,0:00:41.31,0:00:43.61,D,,0,0,0,,uma mensagem de que nós não
+Dialogue: 0,0:00:43.61,0:00:44.67,D,,0,0,0,,vamos mais nos dobrar à
+Dialogue: 0,0:00:44.67,0:00:46.69,D,,0,0,0,,violência, nós temos amor,
+Dialogue: 0,0:00:46.69,0:00:48.31,D,,0,0,0,,nós temos companheirismo e nós
+Dialogue: 0,0:00:48.31,0:00:49.29,D,,0,0,0,,não vamos mais baixar nossa
+Dialogue: 0,0:00:49.29,0:00:50.39,D,,0,0,0,,cabeça. Eu acho que essa
+Dialogue: 0,0:00:50.39,0:00:52.43,D,,0,0,0,,mensagem, ela é universal.

@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:03.25,D,,0,0,0,,Olha, eu diria que de Locarno
+Dialogue: 0,0:00:03.25,0:00:05.43,D,,0,0,0,,até Salonique, na Grécia,
+Dialogue: 0,0:00:05.43,0:00:08.39,D,,0,0,0,,de Salvador a Rio de Janeiro,
+Dialogue: 0,0:00:09.57,0:00:10.47,D,,0,0,0,,as pessoas que assistem A
+Dialogue: 0,0:00:10.47,0:00:11.73,D,,0,0,0,,Margem do Rio conseguem se
+Dialogue: 0,0:00:11.73,0:00:13.41,D,,0,0,0,,conectar com a história do
+Dialogue: 0,0:00:13.41,0:00:14.55,D,,0,0,0,,filme, com a paisagem que o
+Dialogue: 0,0:00:14.55,0:00:16.27,D,,0,0,0,,filme carrega.
+Dialogue: 0,0:00:17.25,0:00:18.99,D,,0,0,0,,O filme leva as pessoas para
+Dialogue: 0,0:00:18.99,0:00:20.39,D,,0,0,0,,dentro dos manguezais do
+Dialogue: 0,0:00:20.39,0:00:22.53,D,,0,0,0,,Recife, para contar uma
+Dialogue: 0,0:00:22.53,0:00:24.65,D,,0,0,0,,história sobre desejo,
+Dialogue: 0,0:00:26.21,0:00:29.45,D,,0,0,0,,sobre medo, sobre perigo,
+Dialogue: 0,0:00:29.45,0:00:30.89,D,,0,0,0,,sobre política, sobre a nossa
+Dialogue: 0,0:00:30.89,0:00:32.29,D,,0,0,0,,sociedade brasileira.
+Dialogue: 0,0:00:33.09,0:00:35.19,D,,0,0,0,,É um filme que tem muitas
+Dialogue: 0,0:00:35.19,0:00:37.03,D,,0,0,0,,camadas e muitos gêneros
+Dialogue: 0,0:00:37.03,0:00:39.91,D,,0,0,0,,dentro dele, mas que a gente
+Dialogue: 0,0:00:39.91,0:00:41.75,D,,0,0,0,,consegue perceber as pessoas
+Dialogue: 0,0:00:41.75,0:00:43.41,D,,0,0,0,,se conectando ao filme por
+Dialogue: 0,0:00:43.41,0:00:46.07,D,,0,0,0,,diferentes caminhos, né?

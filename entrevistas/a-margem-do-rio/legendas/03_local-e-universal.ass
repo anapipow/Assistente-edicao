@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.51,D,,0,0,0,,Eu diria que tem dois aspectos
+Dialogue: 0,0:00:01.51,0:00:02.71,D,,0,0,0,,importantes. O primeiro é
+Dialogue: 0,0:00:02.71,0:00:04.13,D,,0,0,0,,porque mesmo o filme sendo
+Dialogue: 0,0:00:04.13,0:00:05.89,D,,0,0,0,,muito local, um filme de
+Dialogue: 0,0:00:05.89,0:00:07.43,D,,0,0,0,,Recife do Nordeste do Brasil,
+Dialogue: 0,0:00:07.43,0:00:09.11,D,,0,0,0,,eu sinto que ele toca em
+Dialogue: 0,0:00:09.11,0:00:10.97,D,,0,0,0,,aspectos que são universais.
+Dialogue: 0,0:00:10.97,0:00:13.51,D,,0,0,0,,Eu acho que medo, violência,
+Dialogue: 0,0:00:13.51,0:00:15.13,D,,0,0,0,,amor, companheirismo,
+Dialogue: 0,0:00:15.13,0:00:17.13,D,,0,0,0,,família, homofobia,
+Dialogue: 0,0:00:17.13,0:00:18.15,D,,0,0,0,,transfobia são assuntos
+Dialogue: 0,0:00:18.15,0:00:19.67,D,,0,0,0,,universais. Então,
+Dialogue: 0,0:00:19.67,0:00:20.87,D,,0,0,0,,eu acho que as audiências se
+Dialogue: 0,0:00:20.87,0:00:22.35,D,,0,0,0,,conectam de maneira muito
+Dialogue: 0,0:00:22.35,0:00:23.99,D,,0,0,0,,forte com o filme e as reações
+Dialogue: 0,0:00:23.99,0:00:25.51,D,,0,0,0,,sempre são muito fortes com o
+Dialogue: 0,0:00:25.51,0:00:26.47,D,,0,0,0,,filme. As pessoas chegam para
+Dialogue: 0,0:00:26.47,0:00:28.27,D,,0,0,0,,falar e para comentar como um
+Dialogue: 0,0:00:28.27,0:00:29.91,D,,0,0,0,,processo de identificação mesmo.

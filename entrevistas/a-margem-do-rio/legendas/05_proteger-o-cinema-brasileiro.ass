@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.39,D,,0,0,0,,Olha, eu acho que a gente tem
+Dialogue: 0,0:00:02.39,0:00:04.09,D,,0,0,0,,que proteger o mercado
+Dialogue: 0,0:00:04.09,0:00:07.49,D,,0,0,0,,brasileiro em primeiro lugar e
+Dialogue: 0,0:00:07.49,0:00:09.11,D,,0,0,0,,proteger as obras feitas no
+Dialogue: 0,0:00:09.11,0:00:13.37,D,,0,0,0,,Brasil que disputam um espaço
+Dialogue: 0,0:00:13.37,0:00:17.01,D,,0,0,0,,com obras estrangeiras,
+Dialogue: 0,0:00:17.01,0:00:18.41,D,,0,0,0,,norte-americanas.
+Dialogue: 0,0:00:18.41,0:00:23.53,D,,0,0,0,,E eu acho que é dever do poder
+Dialogue: 0,0:00:23.53,0:00:28.67,D,,0,0,0,,público regular esse tipo de
+Dialogue: 0,0:00:28.67,0:00:31.35,D,,0,0,0,,coisa. E a gente fala isso
+Dialogue: 0,0:00:31.35,0:00:32.87,D,,0,0,0,,tanto sobre o streaming,
+Dialogue: 0,0:00:32.87,0:00:34.97,D,,0,0,0,,como a gente viu ontem na
+Dialogue: 0,0:00:34.97,0:00:38.57,D,,0,0,0,,aprovação da regulação do VOD,
+Dialogue: 0,0:00:39.37,0:00:41.39,D,,0,0,0,,mas a presença de filmes
+Dialogue: 0,0:00:41.39,0:00:42.89,D,,0,0,0,,brasileiros nas salas de cinema.
+Dialogue: 0,0:00:42.89,0:00:44.45,D,,0,0,0,,A gente vai lançar o nosso
+Dialogue: 0,0:00:44.45,0:00:47.77,D,,0,0,0,,filme agora em janeiro e é um
+Dialogue: 0,0:00:47.77,0:00:49.87,D,,0,0,0,,trabalho muito, muito difícil
+Dialogue: 0,0:00:49.87,0:00:51.37,D,,0,0,0,,de lançar um filme brasileiro.

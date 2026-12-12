@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:01.83,D,,0,0,0,,Eu acho que a França fez isso
+Dialogue: 0,0:00:01.83,0:00:03.19,D,,0,0,0,,muito bem, eu acho que a
+Dialogue: 0,0:00:03.19,0:00:04.27,D,,0,0,0,,Coreia do Sul fez isso muito
+Dialogue: 0,0:00:04.27,0:00:05.31,D,,0,0,0,,bem, a gente tem precedentes
+Dialogue: 0,0:00:05.31,0:00:07.43,D,,0,0,0,,que funcionam e isso faz com
+Dialogue: 0,0:00:07.43,0:00:09.09,D,,0,0,0,,que as populações se vejam nas
+Dialogue: 0,0:00:09.09,0:00:11.03,D,,0,0,0,,telas, filmes franceses estão
+Dialogue: 0,0:00:11.03,0:00:11.95,D,,0,0,0,,nas salas de cinema,
+Dialogue: 0,0:00:11.95,0:00:13.59,D,,0,0,0,,filmes franceses estão nos
+Dialogue: 0,0:00:13.59,0:00:14.55,D,,0,0,0,,streamings franceses,
+Dialogue: 0,0:00:14.55,0:00:15.81,D,,0,0,0,,filmes sul-coreanos estão nas
+Dialogue: 0,0:00:15.81,0:00:17.63,D,,0,0,0,,salas de cinema fazendo público.
+Dialogue: 0,0:00:17.63,0:00:18.85,D,,0,0,0,,As pessoas têm interesse em
+Dialogue: 0,0:00:18.85,0:00:20.09,D,,0,0,0,,consumir cinema e em consumir
+Dialogue: 0,0:00:20.09,0:00:21.47,D,,0,0,0,,arte, mas a partir do momento
+Dialogue: 0,0:00:21.47,0:00:23.35,D,,0,0,0,,em que esse direito é negado
+Dialogue: 0,0:00:23.35,0:00:25.39,D,,0,0,0,,ou a cultura não é levada a
+Dialogue: 0,0:00:25.39,0:00:27.29,D,,0,0,0,,sério, coisas assim acontecem
+Dialogue: 0,0:00:27.29,0:00:28.03,D,,0,0,0,,como no Brasil.
+Dialogue: 0,0:00:28.03,0:00:29.87,D,,0,0,0,,Eu acho que a gente precisa
+Dialogue: 0,0:00:29.87,0:00:32.71,D,,0,0,0,,continuar pressionando e,
+Dialogue: 0,0:00:32.71,0:00:33.87,D,,0,0,0,,repito, a imprensa tem um
+Dialogue: 0,0:00:33.87,0:00:35.69,D,,0,0,0,,papel fundamental nisso de
+Dialogue: 0,0:00:35.69,0:00:36.73,D,,0,0,0,,pautar esse assunto,
+Dialogue: 0,0:00:36.73,0:00:37.71,D,,0,0,0,,de fazer com que a população
+Dialogue: 0,0:00:37.71,0:00:39.39,D,,0,0,0,,tenha conhecimento do que está
+Dialogue: 0,0:00:39.39,0:00:41.67,D,,0,0,0,,acontecendo de fato e os
+Dialogue: 0,0:00:41.67,0:00:44.19,D,,0,0,0,,artistas de fato se unirem em
+Dialogue: 0,0:00:44.19,0:00:45.45,D,,0,0,0,,um só propósito que é de
+Dialogue: 0,0:00:45.45,0:00:47.52,D,,0,0,0,,proteger o cinema brasileiro.

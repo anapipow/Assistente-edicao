@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.34,0:00:02.48,D,,0,0,0,,Eu acho que por muito tempo,
+Dialogue: 0,0:00:02.48,0:00:04.26,D,,0,0,0,,e eu falo isso porque isso faz
+Dialogue: 0,0:00:04.26,0:00:05.86,D,,0,0,0,,parte de um projeto político
+Dialogue: 0,0:00:05.86,0:00:08.04,D,,0,0,0,,de desvalorizar a cultura
+Dialogue: 0,0:00:08.04,0:00:10.28,D,,0,0,0,,brasileira. Ser artista no
+Dialogue: 0,0:00:10.28,0:00:12.60,D,,0,0,0,,Brasil virou nos últimos anos,
+Dialogue: 0,0:00:12.60,0:00:14.00,D,,0,0,0,,nos últimos governos quase
+Dialogue: 0,0:00:14.00,0:00:16.66,D,,0,0,0,,como um acinte, quase como um
+Dialogue: 0,0:00:16.66,0:00:19.08,D,,0,0,0,,crime, um bando de vagabundos
+Dialogue: 0,0:00:19.08,0:00:20.70,D,,0,0,0,,consumindo dinheiro público
+Dialogue: 0,0:00:20.70,0:00:21.58,D,,0,0,0,,que poderia estar indo para
+Dialogue: 0,0:00:21.58,0:00:23.00,D,,0,0,0,,outro lugar. Isso é um
+Dialogue: 0,0:00:23.00,0:00:24.84,D,,0,0,0,,projeto, esse projeto de
+Dialogue: 0,0:00:24.84,0:00:26.62,D,,0,0,0,,desmoralização artística,
+Dialogue: 0,0:00:26.62,0:00:28.14,D,,0,0,0,,mas eu sinto que no momento em
+Dialogue: 0,0:00:28.14,0:00:30.20,D,,0,0,0,,que o Brasil de fato,
+Dialogue: 0,0:00:30.20,0:00:31.94,D,,0,0,0,,politicamente assumir que a
+Dialogue: 0,0:00:31.94,0:00:33.96,D,,0,0,0,,cultura é um ativo econômico
+Dialogue: 0,0:00:33.96,0:00:35.78,D,,0,0,0,,de extrema importância para o
+Dialogue: 0,0:00:35.78,0:00:37.32,D,,0,0,0,,desenvolvimento do nosso país,
+Dialogue: 0,0:00:37.32,0:00:38.30,D,,0,0,0,,eu acho que as coisas de fato
+Dialogue: 0,0:00:38.30,0:00:39.32,D,,0,0,0,,mudam.

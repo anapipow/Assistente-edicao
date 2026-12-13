@@ -55,3 +55,13 @@ Sem o festival (atemporal):
 6. Longa gaúcho faz da noite fetichista um lugar de cuidado para um jovem com deficiência
 7. Entre o consultório e a casa de fetiche, filme gaúcho inverte quem cuida e quem ameaça
 8. Vencedor do Queer Lion em Veneza, filme gaúcho reimagina a noite queer a partir da deficiência
+
+### Rodada 2 — sem a vitória no Aruanda (já noticiada); foco no enredo
+1. Filme gaúcho faz de uma casa de fetiche refúgio contra a violência médica sobre corpos com deficiência
+2. Longa gaúcho acompanha jovem com deficiência que encontra na noite o cuidado que a medicina nega
+3. Entre o consultório e a casa de fetiche, filme gaúcho inverte quem cuida e quem ameaça
+4. Filme gaúcho confronta a violência da medicina contra corpos com deficiência
+5. Diagnóstico ou desejo: filme gaúcho acompanha jovem com deficiência que trabalha em casa de fetiche
+6. Premiado em Veneza, filme gaúcho põe o desejo de um jovem com deficiência no centro da tela
+7. Filme gaúcho reimagina a noite queer a partir de corpos com deficiência
+8. Longa gaúcho premiado em Veneza expõe o capacitismo do sistema médico

@@ -27,6 +27,7 @@ Sempre **pesquisar o filme na web** (sinopse, elenco, festival) antes de manchet
 - Se o nome do filme já vai no chapéu, não repetir na manchete.
 - Linha aprovada (Jardim dos Silêncios): "Com <elenco>, filme <origem> sobre <tema> <ação> <festival>".
 - Filme com codireção: não atribuir a um só diretor na manchete (ex.: "animação brasileira", não "animação de Otto Guerra").
+- Não repetir na manchete notícia que a Cine Ninja já deu (ex.: vitória no festival); focar no enredo.
 - Linha aprovada (A Margem do Rio): chapéu com o título + "Gênero + lugar concreto + verbo forte + tema" (ex.: *Thriller nos mangues do Recife confronta a religião que oprime corpos LGBT*). Manchete atemporal: sem o festival quando o post não depende dele.
 
 ## Texto do post

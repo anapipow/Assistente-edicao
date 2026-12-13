@@ -76,3 +76,15 @@ Sem o festival:
 8. Filme pernambucano premiado em Locarno faz da amizade entre pessoas LGBT um núcleo de família e proteção
 9. Thriller nos mangues do Recife confronta a religião que oprime corpos LGBT
 10. Premiado em Locarno, filme pernambucano mistura suspense, erotismo e fé nos mangues do Recife
+
+### Rodada 3 — na linha aprovada: "Thriller nos mangues do Recife confronta a religião que oprime corpos LGBT" (chapéu: A MARGEM DO RIO)
+1. Thriller pernambucano encontra nos mangues do Recife um refúgio para o desejo LGBT
+2. Suspense nos mangues do Recife enfrenta a fé que reprime o desejo
+3. Thriller erótico nos mangues do Recife desafia a moral religiosa sobre corpos LGBT
+4. Nos mangues do Recife, thriller pernambucano opõe desejo e repressão religiosa
+5. Thriller pernambucano faz dos mangues do Recife território de liberdade para corpos LGBT
+6. Entre a igreja e o mangue, thriller pernambucano expõe a violência contra corpos LGBT
+7. Thriller premiado em Locarno leva aos mangues do Recife o conflito entre fé e desejo
+8. Nos mangues do Recife, thriller pernambucano celebra o afeto LGBT contra a opressão religiosa
+9. Thriller nos mangues do Recife questiona a religião que dita o que corpos LGBT podem ou não fazer
+10. Desejo e medo no manguezal: thriller pernambucano enfrenta a repressão religiosa no Recife

@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:01.78,D,,0,0,0,,Salve, salve Cine Ninja,
+Dialogue: 0,0:00:01.78,0:00:03.28,D,,0,0,0,,aqui é Renna Costa,
+Dialogue: 0,0:00:03.28,0:00:04.84,D,,0,0,0,,sou atriz do filme A Margem do
+Dialogue: 0,0:00:04.84,0:00:06.34,D,,0,0,0,,Rio que está aqui no Fest
+Dialogue: 0,0:00:06.34,0:00:09.46,D,,0,0,0,,Aruanda. Eu faço Sofia,
+Dialogue: 0,0:00:09.46,0:00:11.28,D,,0,0,0,,uma das amigas do nosso
+Dialogue: 0,0:00:11.28,0:00:13.54,D,,0,0,0,,protagonista Izaquiel que
+Dialogue: 0,0:00:13.54,0:00:15.64,D,,0,0,0,,junto com Mica e Juliana
+Dialogue: 0,0:00:15.64,0:00:19.14,D,,0,0,0,,formam esse núcleo familiar do
+Dialogue: 0,0:00:19.14,0:00:22.62,D,,0,0,0,,filme, nesse lugar de afeto,
+Dialogue: 0,0:00:22.62,0:00:25.60,D,,0,0,0,,nesse lugar de segurança que
+Dialogue: 0,0:00:25.60,0:00:28.02,D,,0,0,0,,às vezes enquanto pessoa LGBT
+Dialogue: 0,0:00:28.02,0:00:30.08,D,,0,0,0,,a gente sabe que muitas das
+Dialogue: 0,0:00:30.08,0:00:31.74,D,,0,0,0,,nossas realidades é nesse
+Dialogue: 0,0:00:31.74,0:00:33.56,D,,0,0,0,,lugar de abandono,
+Dialogue: 0,0:00:33.56,0:00:35.56,D,,0,0,0,,de expulsão dos espaços de
+Dialogue: 0,0:00:35.56,0:00:37.06,D,,0,0,0,,trabalho, da família,
+Dialogue: 0,0:00:37.06,0:00:37.90,D,,0,0,0,,então a gente precisa
+Dialogue: 0,0:00:37.90,0:00:39.92,D,,0,0,0,,reencontrar em outros corpos,
+Dialogue: 0,0:00:41.02,0:00:44.16,D,,0,0,0,,em outras realidades mesmo
+Dialogue: 0,0:00:44.16,0:00:46.08,D,,0,0,0,,esse lugar do afeto.

@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.21,0:00:02.29,D,,0,0,0,,E aí o filme traz essa
+Dialogue: 0,0:00:02.29,0:00:03.97,D,,0,0,0,,abordagem da religião muito
+Dialogue: 0,0:00:03.97,0:00:06.09,D,,0,0,0,,forte enquanto um lugar de
+Dialogue: 0,0:00:06.09,0:00:08.83,D,,0,0,0,,opressão dos nossos corpos e
+Dialogue: 0,0:00:08.83,0:00:10.67,D,,0,0,0,,Izaquiel vive isso muito forte
+Dialogue: 0,0:00:10.67,0:00:13.45,D,,0,0,0,,na pele, esse debate tanto da
+Dialogue: 0,0:00:13.45,0:00:16.11,D,,0,0,0,,família biológica dele quanto
+Dialogue: 0,0:00:16.11,0:00:17.35,D,,0,0,0,,também nesse lugar de
+Dialogue: 0,0:00:17.35,0:00:18.81,D,,0,0,0,,trabalho, essa relação com o
+Dialogue: 0,0:00:18.81,0:00:22.21,D,,0,0,0,,pastor. E historicamente a
+Dialogue: 0,0:00:22.21,0:00:24.49,D,,0,0,0,,religião sempre teve muito,
+Dialogue: 0,0:00:24.49,0:00:26.37,D,,0,0,0,,de uma forma muito opressiva a
+Dialogue: 0,0:00:26.37,0:00:28.91,D,,0,0,0,,partir dos corpos LGBTs,
+Dialogue: 0,0:00:28.91,0:00:31.35,D,,0,0,0,,meio que ditando o que pode e
+Dialogue: 0,0:00:31.35,0:00:32.67,D,,0,0,0,,o que não pode.
+Dialogue: 0,0:00:33.31,0:00:35.09,D,,0,0,0,,E acho que também não é nesse
+Dialogue: 0,0:00:35.09,0:00:37.59,D,,0,0,0,,lugar de estigmatizar a
+Dialogue: 0,0:00:37.59,0:00:39.09,D,,0,0,0,,religião, porque a religião
+Dialogue: 0,0:00:39.09,0:00:40.85,D,,0,0,0,,pode ser plural, mas eu acho
+Dialogue: 0,0:00:40.85,0:00:43.07,D,,0,0,0,,que isso é um reflexo da
+Dialogue: 0,0:00:43.07,0:00:44.17,D,,0,0,0,,realidade mesmo que a gente
+Dialogue: 0,0:00:44.17,0:00:47.61,D,,0,0,0,,vive desses nossos corpos,
+Dialogue: 0,0:00:47.61,0:00:49.13,D,,0,0,0,,desse aprisionamento dos
+Dialogue: 0,0:00:49.13,0:00:50.59,D,,0,0,0,,nossos corpos.

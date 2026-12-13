@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.41,D,,0,0,0,,Eu acho que o filme traz isso
+Dialogue: 0,0:00:01.41,0:00:03.31,D,,0,0,0,,de uma forma muito bonita a
+Dialogue: 0,0:00:03.31,0:00:07.33,D,,0,0,0,,partir desse núcleo familiar e
+Dialogue: 0,0:00:07.33,0:00:09.79,D,,0,0,0,,elas acabam sendo esse
+Dialogue: 0,0:00:09.79,0:00:11.51,D,,0,0,0,,acolhimento que o personagem
+Dialogue: 0,0:00:11.51,0:00:13.99,D,,0,0,0,,precisa, embora elas tenham
+Dialogue: 0,0:00:13.99,0:00:15.39,D,,0,0,0,,também esse lugar muito de
+Dialogue: 0,0:00:15.39,0:00:18.45,D,,0,0,0,,diversão, do deboche e da
+Dialogue: 0,0:00:18.45,0:00:21.53,D,,0,0,0,,festa, porque eu acho que uma
+Dialogue: 0,0:00:21.53,0:00:24.69,D,,0,0,0,,das vinganças que o filme traz
+Dialogue: 0,0:00:24.69,0:00:27.85,D,,0,0,0,,nessa sutileza é também o
+Dialogue: 0,0:00:27.85,0:00:30.83,D,,0,0,0,,estar viva. Então elas gozam a
+Dialogue: 0,0:00:30.83,0:00:32.87,D,,0,0,0,,vida, elas querem celebrar o
+Dialogue: 0,0:00:32.87,0:00:34.97,D,,0,0,0,,estar vivo assim, então o
+Dialogue: 0,0:00:34.97,0:00:37.07,D,,0,0,0,,filme traz isso de uma forma
+Dialogue: 0,0:00:37.07,0:00:38.77,D,,0,0,0,,muito bonita a partir da
+Dialogue: 0,0:00:38.77,0:00:40.05,D,,0,0,0,,ideia, da visão dessas
+Dialogue: 0,0:00:40.05,0:00:41.01,D,,0,0,0,,personagens.

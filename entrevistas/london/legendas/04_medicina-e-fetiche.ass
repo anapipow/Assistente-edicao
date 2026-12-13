@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.31,0:00:03.45,D,,0,0,0,,A medicina é frequentemente
+Dialogue: 0,0:00:03.45,0:00:06.29,D,,0,0,0,,associada ao cuidado,
+Dialogue: 0,0:00:06.29,0:00:08.59,D,,0,0,0,,à limpeza, ao higiênico.
+Dialogue: 0,0:00:08.59,0:00:11.27,D,,0,0,0,,E o fetiche, em outro lado,
+Dialogue: 0,0:00:11.27,0:00:13.65,D,,0,0,0,,é sempre o que não é cuidado,
+Dialogue: 0,0:00:13.65,0:00:16.15,D,,0,0,0,,o que é sujo, o que não é bonito.
+Dialogue: 0,0:00:16.15,0:00:17.79,D,,0,0,0,,E no London a gente quis mudar
+Dialogue: 0,0:00:17.79,0:00:20.37,D,,0,0,0,,isso. A medicina é o perigo,
+Dialogue: 0,0:00:20.37,0:00:21.77,D,,0,0,0,,é o que não é bonito,
+Dialogue: 0,0:00:21.77,0:00:23.37,D,,0,0,0,,é o que é perigoso.
+Dialogue: 0,0:00:23.37,0:00:24.97,D,,0,0,0,,E o fetiche é acesso de
+Dialogue: 0,0:00:24.97,0:00:27.39,D,,0,0,0,,comunidade, de alegria,
+Dialogue: 0,0:00:28.21,0:00:30.81,D,,0,0,0,,de afeto também.
+Dialogue: 0,0:00:30.81,0:00:33.37,D,,0,0,0,,E eu acho que o que a gente
+Dialogue: 0,0:00:33.37,0:00:35.19,D,,0,0,0,,tem escutado quando a gente
+Dialogue: 0,0:00:35.19,0:00:37.83,D,,0,0,0,,passa nos lugares é que a
+Dialogue: 0,0:00:37.83,0:00:39.41,D,,0,0,0,,medicina não é só perigosa
+Dialogue: 0,0:00:39.41,0:00:41.29,D,,0,0,0,,para pessoas com deficiência
+Dialogue: 0,0:00:41.29,0:00:42.93,D,,0,0,0,,ou pessoas queers.
+Dialogue: 0,0:00:42.93,0:00:44.43,D,,0,0,0,,Muita gente tem uma relação
+Dialogue: 0,0:00:44.43,0:00:46.01,D,,0,0,0,,com a medicina de muita
+Dialogue: 0,0:00:46.01,0:00:48.21,D,,0,0,0,,violência. Então, eu acho que
+Dialogue: 0,0:00:48.21,0:00:50.29,D,,0,0,0,,sim existe esse desconforto em
+Dialogue: 0,0:00:50.29,0:00:51.77,D,,0,0,0,,algumas pessoas que ainda não
+Dialogue: 0,0:00:51.77,0:00:53.75,D,,0,0,0,,passaram por isso.

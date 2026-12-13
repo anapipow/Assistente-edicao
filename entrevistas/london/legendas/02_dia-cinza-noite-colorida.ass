@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.36,D,,0,0,0,,É, e acredito que no filme a
+Dialogue: 0,0:00:01.36,0:00:02.14,D,,0,0,0,,gente trata muito essa
+Dialogue: 0,0:00:02.14,0:00:03.54,D,,0,0,0,,dicotomia entre o dia e a
+Dialogue: 0,0:00:03.54,0:00:05.48,D,,0,0,0,,noite, de como a cidade ela é
+Dialogue: 0,0:00:05.48,0:00:06.76,D,,0,0,0,,pra pessoas com deficiência,
+Dialogue: 0,0:00:06.76,0:00:07.98,D,,0,0,0,,de como a cidade é pra pessoas
+Dialogue: 0,0:00:07.98,0:00:09.68,D,,0,0,0,,queers. Então, pra gente,
+Dialogue: 0,0:00:09.68,0:00:10.88,D,,0,0,0,,o que a gente sempre quis é
+Dialogue: 0,0:00:10.88,0:00:12.76,D,,0,0,0,,justamente mudar um pouco esse
+Dialogue: 0,0:00:12.76,0:00:14.16,D,,0,0,0,,olhar do dia enquanto esse
+Dialogue: 0,0:00:14.16,0:00:15.80,D,,0,0,0,,lugar talvez o dia ser mais
+Dialogue: 0,0:00:15.80,0:00:17.78,D,,0,0,0,,cinza, o dia ser mais opressor
+Dialogue: 0,0:00:17.78,0:00:19.14,D,,0,0,0,,e a noite ser bela,
+Dialogue: 0,0:00:19.14,0:00:21.24,D,,0,0,0,,ser colorida, trazer essa
+Dialogue: 0,0:00:21.24,0:00:22.62,D,,0,0,0,,força pro personagem.
+Dialogue: 0,0:00:22.62,0:00:24.18,D,,0,0,0,,Então, acho que isso a gente
+Dialogue: 0,0:00:24.18,0:00:25.20,D,,0,0,0,,vai contrastando o filme
+Dialogue: 0,0:00:25.20,0:00:27.14,D,,0,0,0,,inteiro, e é algo que
+Dialogue: 0,0:00:27.14,0:00:28.90,D,,0,0,0,,pessoalmente nos toca muito.

@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.48,D,,0,0,0,,Eu acho que falar sobre o
+Dialogue: 0,0:00:03.48,0:00:06.18,D,,0,0,0,,sistema médico foi uma escolha
+Dialogue: 0,0:00:06.18,0:00:08.94,D,,0,0,0,,muito forte, porque quando a
+Dialogue: 0,0:00:08.94,0:00:10.62,D,,0,0,0,,gente volta pra história,
+Dialogue: 0,0:00:10.62,0:00:11.74,D,,0,0,0,,e até nos dias atuais,
+Dialogue: 0,0:00:11.74,0:00:14.62,D,,0,0,0,,a medicina, ela mata.
+Dialogue: 0,0:00:14.62,0:00:16.66,D,,0,0,0,,A medicina já fez coisas
+Dialogue: 0,0:00:16.66,0:00:19.34,D,,0,0,0,,horrorosas em nome da ciência,
+Dialogue: 0,0:00:19.34,0:00:21.36,D,,0,0,0,,com vários tipos de corpos.

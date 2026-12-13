@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.66,D,,0,0,0,,E a nossa ideia de construir
+Dialogue: 0,0:00:02.66,0:00:04.76,D,,0,0,0,,esse ambiente foi sempre a
+Dialogue: 0,0:00:04.76,0:00:05.98,D,,0,0,0,,partir dessa ideia,
+Dialogue: 0,0:00:05.98,0:00:07.90,D,,0,0,0,,de a gente trocar esse lugar
+Dialogue: 0,0:00:07.90,0:00:08.84,D,,0,0,0,,com o fetiche.
+Dialogue: 0,0:00:08.84,0:00:11.16,D,,0,0,0,,Enquanto a medicina ocupa esse
+Dialogue: 0,0:00:11.16,0:00:13.12,D,,0,0,0,,lugar do perigo, o fetiche
+Dialogue: 0,0:00:13.12,0:00:16.04,D,,0,0,0,,ocupa esse lugar do cuidado,
+Dialogue: 0,0:00:16.04,0:00:18.06,D,,0,0,0,,que é tão associado à medicina.
+Dialogue: 0,0:00:18.06,0:00:21.30,D,,0,0,0,,E também, por meio de questões
+Dialogue: 0,0:00:21.30,0:00:23.04,D,,0,0,0,,muito técnicas, como a
+Dialogue: 0,0:00:23.04,0:00:24.58,D,,0,0,0,,fotografia, como desenho de
+Dialogue: 0,0:00:24.58,0:00:27.02,D,,0,0,0,,som, a gente conseguir trazer
+Dialogue: 0,0:00:27.02,0:00:28.52,D,,0,0,0,,esse incômodo que está no
+Dialogue: 0,0:00:28.52,0:00:30.90,D,,0,0,0,,personagem para o público se
+Dialogue: 0,0:00:30.90,0:00:33.02,D,,0,0,0,,questionar o quanto aquilo é
+Dialogue: 0,0:00:33.02,0:00:36.02,D,,0,0,0,,realmente confortável de estar
+Dialogue: 0,0:00:36.02,0:00:36.64,D,,0,0,0,,ali.

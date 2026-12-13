@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 216
+PlayResY: 288
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Montserrat CN Bold,11,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.7,0.3,2,8,8,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.26,D,,0,0,0,,Eu sou o Victor Di Marco,
+Dialogue: 0,0:00:01.26,0:00:03.18,D,,0,0,0,,sou diretor, ator e roteirista
+Dialogue: 0,0:00:03.18,0:00:06.46,D,,0,0,0,,de London. E a escolha de
+Dialogue: 0,0:00:06.46,0:00:08.18,D,,0,0,0,,começar o filme falando sobre
+Dialogue: 0,0:00:08.18,0:00:10.14,D,,0,0,0,,a noite, eu acho que...
+Dialogue: 0,0:00:11.12,0:00:12.82,D,,0,0,0,,Acho que existem muitos
+Dialogue: 0,0:00:12.82,0:00:14.64,D,,0,0,0,,fatores, né? Primeiro é porque
+Dialogue: 0,0:00:14.64,0:00:16.30,D,,0,0,0,,acho que a noite é um espaço
+Dialogue: 0,0:00:16.30,0:00:18.96,D,,0,0,0,,de acolhimento pra muitas
+Dialogue: 0,0:00:18.96,0:00:21.16,D,,0,0,0,,comunidades que durante o dia
+Dialogue: 0,0:00:21.16,0:00:23.50,D,,0,0,0,,não podem ser quem são.
+Dialogue: 0,0:00:23.50,0:00:25.44,D,,0,0,0,,Desde a comunidade queer até a
+Dialogue: 0,0:00:25.44,0:00:27.12,D,,0,0,0,,comunidade com deficiência,
+Dialogue: 0,0:00:27.12,0:00:28.18,D,,0,0,0,,que existe essa questão do que
+Dialogue: 0,0:00:28.18,0:00:31.20,D,,0,0,0,,quer ser visto desses olhares,
+Dialogue: 0,0:00:31.20,0:00:32.58,D,,0,0,0,,que de dia são muito mais
+Dialogue: 0,0:00:32.58,0:00:34.38,D,,0,0,0,,violentos do que à noite.
+Dialogue: 0,0:00:34.38,0:00:35.96,D,,0,0,0,,Mas eu acho que também a noite
+Dialogue: 0,0:00:35.96,0:00:39.76,D,,0,0,0,,possui esse lugar do próprio
+Dialogue: 0,0:00:39.76,0:00:41.70,D,,0,0,0,,cinema queer e da gente tentar
+Dialogue: 0,0:00:41.70,0:00:43.84,D,,0,0,0,,orbitar e da gente tentar
+Dialogue: 0,0:00:43.84,0:00:45.44,D,,0,0,0,,reimaginar um outro cinema
+Dialogue: 0,0:00:45.44,0:00:46.94,D,,0,0,0,,queer, que é o que o London
+Dialogue: 0,0:00:46.94,0:00:49.96,D,,0,0,0,,vai fazer, que é a gente
+Dialogue: 0,0:00:49.96,0:00:52.24,D,,0,0,0,,tentar reimaginar essa noite
+Dialogue: 0,0:00:52.24,0:00:54.34,D,,0,0,0,,através de uma outra
+Dialogue: 0,0:00:54.34,0:00:56.44,D,,0,0,0,,sensibilidade e de outros
+Dialogue: 0,0:00:56.44,0:00:58.48,D,,0,0,0,,corpos que ocupem essa noite
+Dialogue: 0,0:00:58.48,0:00:59.40,D,,0,0,0,,também.

@@ -6,14 +6,14 @@ Entrevista de 3min12s, vertical (SDR). Ela se apresenta: "sou atriz do filme A M
 
 ## ⚠️ Checar
 - 00:55 "expulsão dos **espaços** de trabalho" — a transcrição ouviu "passos de trabalho"; pus "espaços" na legenda. Ouvir.
-- 01:30 "uma das vinganças que o filme traz… é também o estar **viva**" (a 2ª leitura ouviu "vivo"; logo depois ela diz "celebrar o estar vivo"). Mantive como transcrito.
-- 03:04 "desse **aprisionamento** dos nossos corpos" (transcrição: "aprovisionamento") — corrigido.
+- 01:35 "uma das vinganças que o filme traz… é também o estar **viva**" (a 2ª leitura ouviu "vivo"; logo depois ela diz "celebrar o estar vivo"). Mantive como transcrito.
+- 03:05 "desse **aprisionamento** dos nossos corpos" (transcrição: "aprovisionamento") — corrigido.
 
 ## Aspas
 | # | Tempo | Literal → versão para card | |
 |---|---|---|---|
 | 1 | 01:25–01:36 | "Uma das vinganças que o filme traz, nessa sutileza, é também o estar viva. Elas gozam a vida, elas querem celebrar o estar vivo." | ⭐ |
-| 2 | 00:41–01:07 | "Enquanto pessoa LGBT, muitas das nossas realidades são de abandono, de expulsão dos espaços de trabalho, da família. Então a gente precisa reencontrar em outros corpos esse lugar do afeto." | ⭐ |
+| 2 | 00:46–01:07 | "Enquanto pessoa LGBT, muitas das nossas realidades são de abandono, de expulsão dos espaços de trabalho, da família. Então a gente precisa reencontrar em outros corpos esse lugar do afeto." | ⭐ |
 | 3 | 02:37–02:49 | "Historicamente a religião sempre foi muito opressiva com os corpos LGBTs, meio que ditando o que pode e o que não pode." | ⭐ |
 | 4 | 02:50–03:07 | "Não é nesse lugar de estigmatizar a religião, porque a religião pode ser plural. Mas isso é um reflexo da realidade que a gente vive, desse aprisionamento dos nossos corpos." | |
 

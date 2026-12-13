@@ -64,3 +64,15 @@ Sem o festival:
 6. Filme pernambucano premiado em Locarno acompanha homem que busca encontros secretos nos mangues do Recife
 7. Do mangue do Recife para o mundo: filme premiado em Locarno e no Festival do Rio estreia nos cinemas em janeiro
 8. Diretores de filme premiado em Locarno cobram proteção ao cinema brasileiro nas salas e no streaming
+
+### Rodada 2 — sem o festival (atemporal; vale para diretores + Renna)
+1. Desejo, fé e violência: filme pernambucano premiado em Locarno mergulha nos mangues do Recife
+2. Filme pernambucano premiado em Locarno acompanha homem gay dividido entre a igreja e os encontros no mangue
+3. Entre o culto e o manguezal: filme pernambucano retrata desejo e repressão religiosa no Recife
+4. Premiado em Locarno e no Festival do Rio, filme pernambucano chega aos cinemas em janeiro
+5. Com Caíque Copque e Ítalo Martins, filme pernambucano transforma os mangues do Recife em refúgio para o desejo
+6. Diretores e elenco de filme premiado em Locarno defendem o afeto como resistência LGBT
+7. Do Recife para Locarno: primeiro longa de Enock Carvalho e Matheus Farias leva o mangue ao mundo
+8. Filme pernambucano premiado em Locarno faz da amizade entre pessoas LGBT um núcleo de família e proteção
+9. Thriller nos mangues do Recife confronta a religião que oprime corpos LGBT
+10. Premiado em Locarno, filme pernambucano mistura suspense, erotismo e fé nos mangues do Recife

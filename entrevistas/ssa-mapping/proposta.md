@@ -22,3 +22,18 @@ O corte 3 está dentro do 2: usar um ou outro.
 - Pesquisa: 6ª edição em 12–13/12, Praça Maria Felipa, Distrito Criativo do Comércio; realização Baluart Produtora + Agência Ilimitado.
 - Entrevista (não conferido): "há quase dez anos", "maior edição", "praticamente dobrou de tamanho"; iluminação permanente do Mercado Modelo e do Elevador Lacerda.
 - Sobrenome do Diogo (Atlas Imaginário): a confirmar.
+
+## Texto do post (reels)
+
+Em Salvador, o Elevador Lacerda e o Mercado Modelo viraram telas gigantes para a 6ª edição do SSA Mapping, o maior festival de videomapping do Nordeste. A Cine Ninja foi até a Praça Maria Felipa e conversou com Zé Enrique Iglesias, idealizador do festival, e com os artistas Gabriela Bila e Diogo Costa Pinto, do Atlas Imaginário, Amazônia. 🎬
+
+Arte, tecnologia e cidade: o mote do festival é "ocupar espaços públicos quando eles não são ocupados à noite", conta Zé. Além do videomapping, a programação reúne domos imersivos e instalações interativas.
+
+Nesta edição, que "praticamente dobrou de tamanho", o SSA Mapping também deixa um legado: a iluminação permanente do Mercado Modelo e do Elevador Lacerda, "de ativo para a cidade".
+
+Vindo de Belém, o Atlas Imaginário imagina a cidade amazônica daqui a 100 anos, numa obra interativa feita com artistas locais e montada pela primeira vez em praça pública. Nada de óculos ou joystick: o público interage com "cestaria, peneiras, fitas, o corpo, o movimento, a linguagem do carnaval", explica Gabriela.
+
+📍 SSA Mapping · Praça Maria Felipa, Salvador (BA)
+🎥 Cobertura: Cine Ninja
+
+#CineNinja #SSAMapping #Videomapping #Salvador #Bahia #ArteETecnologia #ArtePública #AtlasImaginário

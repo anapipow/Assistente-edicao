@@ -2,7 +2,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageChops
 import sys,os,subprocess
 D="/tmp/claude-0/s/473134619744/scratchpad/idv/"
 W,H=1080,1920; X0=84; FPS=30; DUR=6.0
-FN=ImageFont.truetype(D+"Anton.ttf",66); FR=ImageFont.truetype(D+"Montserrat-500.ttf",31)
+FN=ImageFont.truetype(D+"Anton.ttf",66); FR=ImageFont.truetype(D+"Montserrat-700.ttf",35)
 LOGO=Image.open(D+"logo_branca.png").getchannel("A")
 def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
 def inout(x): x=max(0,min(1,x)); return 3*x*x-2*x*x*x
@@ -10,7 +10,7 @@ def text_layer(names,roles,ybot=1560):
   L=Image.new("L",(W,H),0); d=ImageDraw.Draw(L); y=0; it=[]
   for n in names: it.append((FN,n,y,255)); y+=82
   y+=14
-  for r in roles: it.append((FR,r,y+4,237)); y+=44
+  for r in roles: it.append((FR,r,y+4,255)); y+=48
   h=y-8; top=ybot-h; right=0
   for f,s,yy,a in it:
     oy=d.textbbox((0,0),"H",font=f)[1]; d.text((X0+28,top+yy-oy),s,font=f,fill=a)
@@ -20,13 +20,13 @@ def frame(T,top,h,right,t,logo):
   out=1-ease((t-5.4)/0.5)
   A=Image.new("L",(W,H),0); d=ImageDraw.Draw(A)
   if logo:
-    lwmax=(W-30-(right+30))/1.25; lh=min(h+20,150,int(lwmax*LOGO.height/LOGO.width)); lw=round(LOGO.width*lh/LOGO.height); Lg=LOGO.resize((lw,lh),Image.LANCZOS)
-    start=X0+28; end=right+30
+    lh=min(h+20,150); lw=round(LOGO.width*lh/LOGO.height); Lg=LOGO.resize((lw,lh),Image.LANCZOS)
+    start=X0+28; end=W+10
     # logo travel
-    p=inout((t-0.35)/0.95); lx=start+(end-start)*p
-    a_in=ease(t/0.3); a_out=1-ease((t-1.3)/0.3)
+    p=inout((t-0.35)/1.1); lx=start+(end-start)*p
+    a_in=ease(t/0.3); a_out=1
     la=a_in*a_out
-    reveal=lx-12 if t<1.3 else W
+    reveal=lx-12 if p<1 else W
     # curtain: text visible left of logo's left edge (soft 24px)
     m=Image.new("L",(W,H),0); md=ImageDraw.Draw(m)
     for k in range(24): md.rectangle([0,0,int(reveal-24+k),H],fill=int(255*(k+1)/24)) if reveal<W else None
@@ -39,7 +39,7 @@ def frame(T,top,h,right,t,logo):
       for g,ga in ((3,0.10),(2,0.18),(1,0.30)):
         gx=round(lx-g*22*min(1,4*p*(1-p)+0.001))
         layer=Image.new("L",(W,H),0); layer.paste(Lg,(gx,ly)); A=ImageChops.lighter(A,layer.point(lambda v:int(v*ga*la)))
-      sx=1+0.25*ease((t-1.3)/0.3)
+      sx=1
       Lg2=Lg if sx==1 else Lg.resize((round(lw*sx),lh),Image.LANCZOS)
       layer=Image.new("L",(W,H),0); layer.paste(Lg2,(round(lx),ly)); A=ImageChops.lighter(A,layer.point(lambda v:int(v*la)))
   else:
